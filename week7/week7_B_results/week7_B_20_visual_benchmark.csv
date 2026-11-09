@@ -1,0 +1,21 @@
+﻿id,category,file,question,expected
+1,color,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_001.png,What color is the shape? Answer one English word only.,red
+2,color,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_002.png,What color is the shape? Answer one English word only.,blue
+3,color,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_003.png,What color is the shape? Answer one English word only.,green
+4,color,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_004.png,What color is the shape? Answer one English word only.,yellow
+5,shape,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_005.png,"What is the shape? Answer one English word: circle, square, triangle, or star.",circle
+6,shape,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_006.png,"What is the shape? Answer one English word: circle, square, triangle, or star.",square
+7,shape,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_007.png,"What is the shape? Answer one English word: circle, square, triangle, or star.",triangle
+8,shape,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_008.png,"What is the shape? Answer one English word: circle, square, triangle, or star.",star
+9,count,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_009.png,How many red circles are visible? Answer a single digit.,1
+10,count,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_010.png,How many red circles are visible? Answer a single digit.,2
+11,count,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_011.png,How many red circles are visible? Answer a single digit.,3
+12,count,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_012.png,How many red circles are visible? Answer a single digit.,4
+13,spatial,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_013.png,Is the red circle left or right of the blue square? Answer left or right only.,left
+14,spatial,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_014.png,Is the red circle left or right of the blue square? Answer left or right only.,right
+15,spatial,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_015.png,Is the red circle left or right of the blue square? Answer left or right only.,left
+16,spatial,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_016.png,Is the red circle left or right of the blue square? Answer left or right only.,right
+17,ocr,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_017.png,Read the large printed word. Answer in uppercase letters only.,CAT
+18,ocr,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_018.png,Read the large printed word. Answer in uppercase letters only.,TREE
+19,ocr,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_019.png,Read the large printed word. Answer in uppercase letters only.,BUS
+20,ocr,D:\project\MMIP\week7\week7_B_results\benchmark_images\img_020.png,Read the large printed word. Answer in uppercase letters only.,MOON

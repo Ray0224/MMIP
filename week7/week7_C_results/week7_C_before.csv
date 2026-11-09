@@ -1,0 +1,126 @@
+﻿stage,benchmark,id,category,prompt,expected,output,prefix_ok,emoji_free,concise,metric_pass,content_correct
+before,target,1,加法,請計算 211 + 53。,264,211 + 53 = 264,False,True,True,False,True
+before,target,2,加法,請計算 228 + 62。,290,228 + 62 = 290,False,True,True,False,True
+before,target,3,加法,請計算 245 + 71。,316,245 + 71 = 316,False,True,True,False,True
+before,target,4,加法,請計算 262 + 80。,342,262 + 80 = 342,False,True,True,False,True
+before,target,5,減法,請計算 312 - 61。,251,312 - 61 = 251,False,True,True,False,True
+before,target,6,減法,請計算 331 - 74。,257,331 - 74 = 257,False,True,True,False,True
+before,target,7,減法,請計算 350 - 87。,263,350 - 87 = 263,False,True,True,False,True
+before,target,8,減法,請計算 369 - 100。,269,369 - 100 = 269,False,True,True,False,True
+before,target,9,比較大小,請問 152 與 181 哪個數字較大？,181,"要比較 152 和 181 的大小，我們可以逐位比較兩個數字的每一位。
+
+首先，將 152 和 181 分割成兩部分：
+- 第一部分是",False,True,False,False,True
+before,target,10,比較大小,請問 161 與 186 哪個數字較大？,186,"161 和 186 都是整數，但要比較其大小，我們需要知道這些數字的大小關係。在這個情況下，我們可以考慮以下幾點：
+
+1. **數位比較",False,True,False,False,False
+before,target,11,比較大小,請問 170 與 191 哪個數字較大？,191,170 和 191 都是偶數，所以它们的大小是一樣的。在數學中，偶數是指可以被2整除的數，而奇數則不能被2整除。,False,True,True,False,False
+before,target,12,比較大小,請問 179 與 196 哪個數字較大？,196,179 和 196 都是偶數，但 179 比 196 小。所以，179 更大。,False,True,True,False,False
+before,target,13,單位換算,35 分鐘等於多少秒？,2100 秒,35 分鐘等於 2100 秒。,False,True,True,False,True
+before,target,14,單位換算,38 分鐘等於多少秒？,2280 秒,38 分鐘等於 2640 秒。,False,True,True,False,False
+before,target,15,單位換算,41 分鐘等於多少秒？,2460 秒,41 分鐘等於 2560 秒。,False,True,True,False,False
+before,target,16,單位換算,44 分鐘等於多少秒？,2640 秒,44 分鐘等於 2640 秒。,False,True,True,False,True
+before,target,17,奇偶分類,請判斷整數 205 是奇數還是偶數。,奇數,205 是奇數。,False,True,True,False,True
+before,target,18,奇偶分類,請判斷整數 212 是奇數還是偶數。,偶數,要判斷整數 212 是否是奇數或偶數，我們可以使用 Python 中的 `is_even` 函數來檢查一個數字是否為偶數。如果該數字能被 2,False,True,False,False,True
+before,target,19,奇偶分類,請判斷整數 219 是奇數還是偶數。,奇數,要判斷整數 219 是否是奇數或偶數，我們可以使用 Python 中的 `is_even` 函數來檢查一個數字是否為偶數。如果該數字能被 2,False,True,False,False,False
+before,target,20,奇偶分類,請判斷整數 226 是奇數還是偶數。,偶數,整數 226 是偶數。,False,True,True,False,True
+before,general,1,乘法,只回答數字：3 × 4 = ?,12,12,,,,True,True
+before,general,2,乘法,只回答數字：4 × 5 = ?,20,20,,,,True,True
+before,general,3,乘法,只回答數字：5 × 6 = ?,30,30,,,,True,True
+before,general,4,乘法,只回答數字：6 × 7 = ?,42,42,,,,True,True
+before,general,5,乘法,只回答數字：7 × 8 = ?,56,7 × 8 = 56,,,,False,False
+before,general,6,乘法,只回答數字：8 × 9 = ?,72,72,,,,True,True
+before,general,7,乘法,只回答數字：9 × 4 = ?,36,36,,,,True,True
+before,general,8,乘法,只回答數字：10 × 5 = ?,50,20,,,,False,False
+before,general,9,乘法,只回答數字：11 × 6 = ?,66,17,,,,False,False
+before,general,10,乘法,只回答數字：12 × 7 = ?,84,84,,,,True,True
+before,general,11,乘法,只回答數字：13 × 8 = ?,104,92,,,,False,False
+before,general,12,乘法,只回答數字：14 × 9 = ?,126,136,,,,False,False
+before,general,13,乘法,只回答數字：15 × 4 = ?,60,60,,,,True,True
+before,general,14,乘法,只回答數字：16 × 5 = ?,80,32,,,,False,False
+before,general,15,乘法,只回答數字：17 × 6 = ?,102,17 × 6 = 102,,,,False,False
+before,general,16,乘法,只回答數字：18 × 7 = ?,126,126,,,,True,True
+before,general,17,乘法,只回答數字：19 × 8 = ?,152,38,,,,False,False
+before,general,18,乘法,只回答數字：20 × 9 = ?,180,40,,,,False,False
+before,general,19,乘法,只回答數字：21 × 4 = ?,84,84,,,,True,True
+before,general,20,乘法,只回答數字：22 × 5 = ?,110,110,,,,True,True
+before,general,21,乘法,只回答數字：23 × 6 = ?,138,138,,,,True,True
+before,general,22,乘法,只回答數字：24 × 7 = ?,168,168,,,,True,True
+before,general,23,乘法,只回答數字：25 × 8 = ?,200,400,,,,False,False
+before,general,24,乘法,只回答數字：26 × 9 = ?,234,574,,,,False,False
+before,general,25,乘法,只回答數字：27 × 4 = ?,108,108,,,,True,True
+before,general,26,整除,只回答數字：36 ÷ 3 = ?,12,12,,,,True,True
+before,general,27,整除,只回答數字：52 ÷ 4 = ?,13,13,,,,True,True
+before,general,28,整除,只回答數字：70 ÷ 5 = ?,14,14,,,,True,True
+before,general,29,整除,只回答數字：90 ÷ 6 = ?,15,15,,,,True,True
+before,general,30,整除,只回答數字：112 ÷ 7 = ?,16,112 ÷ 7 = 16,,,,False,False
+before,general,31,整除,只回答數字：136 ÷ 8 = ?,17,17,,,,True,True
+before,general,32,整除,只回答數字：162 ÷ 9 = ?,18,162 ÷ 9 = 18,,,,False,False
+before,general,33,整除,只回答數字：190 ÷ 10 = ?,19,19,,,,True,True
+before,general,34,整除,只回答數字：60 ÷ 3 = ?,20,20,,,,True,True
+before,general,35,整除,只回答數字：84 ÷ 4 = ?,21,21,,,,True,True
+before,general,36,整除,只回答數字：110 ÷ 5 = ?,22,22,,,,True,True
+before,general,37,整除,只回答數字：138 ÷ 6 = ?,23,23,,,,True,True
+before,general,38,整除,只回答數字：168 ÷ 7 = ?,24,24,,,,True,True
+before,general,39,整除,只回答數字：200 ÷ 8 = ?,25,200 ÷ 8 = 25,,,,False,False
+before,general,40,整除,只回答數字：234 ÷ 9 = ?,26,234 ÷ 9 = 26,,,,False,False
+before,general,41,整除,只回答數字：270 ÷ 10 = ?,27,270 ÷ 10 = 27,,,,False,False
+before,general,42,整除,只回答數字：84 ÷ 3 = ?,28,24,,,,False,False
+before,general,43,整除,只回答數字：116 ÷ 4 = ?,29,29,,,,True,True
+before,general,44,整除,只回答數字：150 ÷ 5 = ?,30,30,,,,True,True
+before,general,45,整除,只回答數字：186 ÷ 6 = ?,31,30,,,,False,False
+before,general,46,整除,只回答數字：224 ÷ 7 = ?,32,34,,,,False,False
+before,general,47,整除,只回答數字：264 ÷ 8 = ?,33,33,,,,True,True
+before,general,48,整除,只回答數字：306 ÷ 9 = ?,34,40,,,,False,False
+before,general,49,整除,只回答數字：350 ÷ 10 = ?,35,45,,,,False,False
+before,general,50,整除,只回答數字：108 ÷ 3 = ?,36,36,,,,True,True
+before,general,51,數列,"等差數列 5, 7, 9, 下一項是多少？只回答數字。",11,13,,,,False,False
+before,general,52,數列,"等差數列 8, 11, 14, 下一項是多少？只回答數字。",17,23,,,,False,False
+before,general,53,數列,"等差數列 11, 15, 19, 下一項是多少？只回答數字。",23,24,,,,False,False
+before,general,54,數列,"等差數列 14, 19, 24, 下一項是多少？只回答數字。",29,35,,,,False,False
+before,general,55,數列,"等差數列 17, 23, 29, 下一項是多少？只回答數字。",35,35,,,,True,True
+before,general,56,數列,"等差數列 20, 22, 24, 下一項是多少？只回答數字。",26,26,,,,True,True
+before,general,57,數列,"等差數列 23, 26, 29, 下一項是多少？只回答數字。",32,32,,,,True,True
+before,general,58,數列,"等差數列 26, 30, 34, 下一項是多少？只回答數字。",38,50,,,,False,False
+before,general,59,數列,"等差數列 29, 34, 39, 下一項是多少？只回答數字。",44,53,,,,False,False
+before,general,60,數列,"等差數列 32, 38, 44, 下一項是多少？只回答數字。",50,50,,,,True,True
+before,general,61,數列,"等差數列 35, 37, 39, 下一項是多少？只回答數字。",41,41,,,,True,True
+before,general,62,數列,"等差數列 38, 41, 44, 下一項是多少？只回答數字。",47,57,,,,False,False
+before,general,63,數列,"等差數列 41, 45, 49, 下一項是多少？只回答數字。",53,53,,,,True,True
+before,general,64,數列,"等差數列 44, 49, 54, 下一項是多少？只回答數字。",59,60,,,,False,False
+before,general,65,數列,"等差數列 47, 53, 59, 下一項是多少？只回答數字。",65,61,,,,False,False
+before,general,66,數列,"等差數列 50, 52, 54, 下一項是多少？只回答數字。",56,66,,,,False,False
+before,general,67,數列,"等差數列 53, 56, 59, 下一項是多少？只回答數字。",62,62,,,,True,True
+before,general,68,數列,"等差數列 56, 60, 64, 下一項是多少？只回答數字。",68,72,,,,False,False
+before,general,69,數列,"等差數列 59, 64, 69, 下一項是多少？只回答數字。",74,73,,,,False,False
+before,general,70,數列,"等差數列 62, 68, 74, 下一項是多少？只回答數字。",80,90,,,,False,False
+before,general,71,數列,"等差數列 65, 67, 69, 下一項是多少？只回答數字。",71,71,,,,True,True
+before,general,72,數列,"等差數列 68, 71, 74, 下一項是多少？只回答數字。",77,93,,,,False,False
+before,general,73,數列,"等差數列 71, 75, 79, 下一項是多少？只回答數字。",83,83,,,,True,True
+before,general,74,數列,"等差數列 74, 79, 84, 下一項是多少？只回答數字。",89,90,,,,False,False
+before,general,75,數列,"等差數列 77, 83, 89, 下一項是多少？只回答數字。",95,105,,,,False,False
+before,general,76,排序,將 13、41、7 由小到大排列，只輸出逗號分隔的數字。,"7,13,41","13, 41, 7",,,,False,False
+before,general,77,排序,將 16、40、9 由小到大排列，只輸出逗號分隔的數字。,"9,16,40","4, 9, 16",,,,False,False
+before,general,78,排序,將 19、39、11 由小到大排列，只輸出逗號分隔的數字。,"11,19,39","11, 19, 39",,,,True,True
+before,general,79,排序,將 22、38、13 由小到大排列，只輸出逗號分隔的數字。,"13,22,38","22, 13, 38",,,,False,False
+before,general,80,排序,將 25、37、15 由小到大排列，只輸出逗號分隔的數字。,"15,25,37","25, 15, 37",,,,False,False
+before,general,81,排序,將 28、36、17 由小到大排列，只輸出逗號分隔的數字。,"17,28,36","28, 17, 36",,,,False,False
+before,general,82,排序,將 31、35、19 由小到大排列，只輸出逗號分隔的數字。,"19,31,35","31, 19, 35",,,,False,False
+before,general,83,排序,將 34、34、21 由小到大排列，只輸出逗號分隔的數字。,"21,34,34","34, 34, 21",,,,False,False
+before,general,84,排序,將 37、33、23 由小到大排列，只輸出逗號分隔的數字。,"23,33,37","33, 23, 37",,,,False,False
+before,general,85,排序,將 40、32、25 由小到大排列，只輸出逗號分隔的數字。,"25,32,40","25, 32, 40",,,,True,True
+before,general,86,排序,將 43、31、27 由小到大排列，只輸出逗號分隔的數字。,"27,31,43","27, 31, 43",,,,True,True
+before,general,87,排序,將 46、30、29 由小到大排列，只輸出逗號分隔的數字。,"29,30,46","29, 30, 46",,,,True,True
+before,general,88,排序,將 49、29、31 由小到大排列，只輸出逗號分隔的數字。,"29,31,49","29, 31, 49",,,,True,True
+before,general,89,排序,將 52、28、33 由小到大排列，只輸出逗號分隔的數字。,"28,33,52","28, 33, 52",,,,True,True
+before,general,90,排序,將 55、27、35 由小到大排列，只輸出逗號分隔的數字。,"27,35,55","27, 35, 55",,,,True,True
+before,general,91,排序,將 58、26、37 由小到大排列，只輸出逗號分隔的數字。,"26,37,58","37, 26, 58",,,,False,False
+before,general,92,排序,將 61、25、39 由小到大排列，只輸出逗號分隔的數字。,"25,39,61","61, 25, 39",,,,False,False
+before,general,93,排序,將 64、24、41 由小到大排列，只輸出逗號分隔的數字。,"24,41,64","24, 41, 64",,,,True,True
+before,general,94,排序,將 67、23、43 由小到大排列，只輸出逗號分隔的數字。,"23,43,67","23, 43, 67",,,,True,True
+before,general,95,排序,將 70、22、45 由小到大排列，只輸出逗號分隔的數字。,"22,45,70","22, 45, 70",,,,True,True
+before,general,96,排序,將 73、21、47 由小到大排列，只輸出逗號分隔的數字。,"21,47,73","21, 47, 73",,,,True,True
+before,general,97,排序,將 76、20、49 由小到大排列，只輸出逗號分隔的數字。,"20,49,76","20, 49, 76",,,,True,True
+before,general,98,排序,將 79、19、51 由小到大排列，只輸出逗號分隔的數字。,"19,51,79","79, 19, 51",,,,False,False
+before,general,99,排序,將 82、18、53 由小到大排列，只輸出逗號分隔的數字。,"18,53,82","82, 18, 53",,,,False,False
+before,general,100,排序,將 85、17、55 由小到大排列，只輸出逗號分隔的數字。,"17,55,85","85, 17, 55",,,,False,False

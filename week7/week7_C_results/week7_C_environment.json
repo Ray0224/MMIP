@@ -1,0 +1,18 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "seed": 42,
+  "torch": "2.5.1+cu121",
+  "transformers": "4.56.2",
+  "trl": "0.23.1",
+  "peft": "0.17.1",
+  "gpu": "NVIDIA GeForce RTX 2060",
+  "train_examples": 120,
+  "target_questions": 20,
+  "general_questions": 100,
+  "max_steps": 40,
+  "lora_r": 8,
+  "dpo_beta": 0.1,
+  "learning_rate": 2e-05,
+  "train_seconds": 42.2,
+  "train_peak_torch_allocated_mb": 1282.6
+}

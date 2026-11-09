@@ -1,0 +1,4 @@
+﻿precision,n,accuracy,avg_latency_sec,mean_torch_allocated_mb,peak_allocated_mb,accuracy_pct
+FP16,20,0.55,0.10325,959.3804634602864,961.4,55.0
+INT8,20,0.55,0.5805,612.14746434135,617.7,55.0
+NF4,20,0.7,0.14984999999999998,461.43075977292835,470.5,70.0

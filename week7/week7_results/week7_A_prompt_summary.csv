@@ -1,0 +1,5 @@
+﻿group,n,accuracy,avg_latency_sec,accuracy_pct
+Baseline,20,0.55,0.10325,55.0
+Combined,20,0.55,0.09815,55.0
+Few-shot,20,0.55,0.10774999999999998,55.0
+Structured,20,0.35,0.1076,35.0

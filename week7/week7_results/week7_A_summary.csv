@@ -1,0 +1,3 @@
+﻿group,n,accuracy,avg_latency_sec,max_peak_allocated_mb,accuracy_pct
+Baseline,20,0.55,0.10325,961.4,55.0
+Few-shot,20,0.55,0.10774999999999998,967.4,55.0
