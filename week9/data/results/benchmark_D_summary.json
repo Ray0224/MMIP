@@ -1,0 +1,14 @@
+{
+  "method": "D",
+  "backend": "local_lora_sequence_classifier",
+  "model_load_sec": 21.530086799990386,
+  "requested_cases": 30,
+  "completed_cases": 30,
+  "schema_valid_rate": 1.0,
+  "routing_accuracy": 0.5333333333333333,
+  "mean_latency_sec": 0.05320678667242949,
+  "p95_latency_sec": 0.03869815000216476,
+  "api_cost_usd": 0.0,
+  "local_compute_cost_usd": null,
+  "note": "Local classifier, not TypeSafe Jev. Latency excludes model load and BLIP/YOLO preprocessing."
+}

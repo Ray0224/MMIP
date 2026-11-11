@@ -1,0 +1,6 @@
+{
+  "samples": 30,
+  "accuracy": 0.4,
+  "average_latency_sec": 0.0373980133406197,
+  "schema_validity": 1.0
+}

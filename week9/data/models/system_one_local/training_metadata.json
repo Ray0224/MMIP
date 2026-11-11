@@ -1,0 +1,48 @@
+{
+  "type": "local_lora_sequence_classifier",
+  "not_official_jev": true,
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "routes": [
+    "repair",
+    "safety",
+    "status",
+    "consultation",
+    "other"
+  ],
+  "train_samples": 180,
+  "epochs": 5,
+  "optimizer_steps": 115,
+  "train_log": [
+    {
+      "epoch": 1,
+      "loss": 5.17263,
+      "train_accuracy": 0.1556
+    },
+    {
+      "epoch": 2,
+      "loss": 3.642,
+      "train_accuracy": 0.2167
+    },
+    {
+      "epoch": 3,
+      "loss": 2.78272,
+      "train_accuracy": 0.25
+    },
+    {
+      "epoch": 4,
+      "loss": 2.00146,
+      "train_accuracy": 0.2833
+    },
+    {
+      "epoch": 5,
+      "loss": 1.60856,
+      "train_accuracy": 0.3611
+    }
+  ],
+  "gpu": "NVIDIA GeForce RTX 2060",
+  "dtype": "float32",
+  "lr": 2e-05,
+  "batch": 1,
+  "accum": 8,
+  "max_len": 128
+}

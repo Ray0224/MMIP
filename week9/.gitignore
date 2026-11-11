@@ -1,0 +1,23 @@
+# Python / Jupyter 暫存
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# 真實個資及本機練習工單
+data/results/demo_tickets.json
+
+# Hugging Face 大型模型快取
+data/models/hf_cache/
+
+# LoRA 訓練過程中的中途檢查點
+data/models/sft_lora/checkpoint-*/
+
+# D-v2 不再使用的模型權重
+data/models/system_one_local_v2/
+
+# 舊版備份
+backup/
+
+# 壓縮檔
+*.rar
+*.zip

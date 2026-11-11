@@ -1,0 +1,12 @@
+{
+  "passed": 18,
+  "total": 18,
+  "all_passed": true,
+  "disclaimer": "These are local deterministic schema/UX/dialogue tests, not experiments A-D.",
+  "ux_demo": {
+    "chars_before": 198,
+    "chars_after": 81,
+    "reading_time_proxy_before_sec": 39.6,
+    "reading_time_proxy_after_sec": 16.2
+  }
+}

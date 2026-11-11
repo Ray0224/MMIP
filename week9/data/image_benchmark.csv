@@ -1,0 +1,3 @@
+﻿id,message,expected_route,scenario,context,image_path
+I01,請幫我辨識這張圖片，路面需要報修嗎？,repair,合成坑洞圖，僅上傳管線示範,,data/raw/illustrative_pothole.png
+I02,這張照片中的裂縫需要維修嗎？,repair,合成裂縫圖，僅上傳管線示範,,data/raw/illustrative_crack.png
