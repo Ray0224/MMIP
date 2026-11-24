@@ -1,0 +1,9 @@
+﻿id,video,question,pred_video,expected_position,pred_position,correct_video,correct_position,latency_ms
+1,silent_real,第一段無聲影片，撲克牌原本在哪裡？,silent_real,左側,左側,1,1,186.3
+2,silent_real,第一段無聲影片，撲克牌最後在哪裡？,silent_real,右側,右側,1,1,47.5
+3,silent_real,第一段無聲影片，撲克牌如何移動？,silent_real,右側,右側,1,1,49.4
+4,silent_real,那它原本在哪裡？,silent_real,左側,左側,1,1,47.8
+5,spoken_real,第二段有聲影片，撲克牌原本在哪裡？,spoken_real,左側,左側,1,1,43.4
+6,spoken_real,第二段有聲影片，撲克牌最後在哪裡？,spoken_real,右側,右側,1,1,44.6
+7,spoken_real,第二段有聲影片，撲克牌如何移動？,spoken_real,右側,右側,1,1,44.1
+8,spoken_real,那它原本在哪裡？,spoken_real,左側,左側,1,1,44.8

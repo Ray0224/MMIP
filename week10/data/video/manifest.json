@@ -1,0 +1,20 @@
+[
+  {
+    "id": "silent_real",
+    "file": "VID_20261124_140246.mp4",
+    "type": "user_recorded_silent",
+    "transcript": "",
+    "transcript_status": "not_applicable",
+    "ground_truth": "撲克牌盒從保溫瓶左側移動到右側",
+    "recorded_by_user": true
+  },
+  {
+    "id": "spoken_real",
+    "file": "VID_20261124_140329.mp4",
+    "type": "user_recorded_spoken",
+    "transcript": "撲克牌在保溫瓶的左邊，現在撲克牌在保溫瓶的右邊。",
+    "transcript_status": "completed_unreviewed",
+    "ground_truth": "撲克牌盒從保溫瓶左側移動到右側",
+    "recorded_by_user": true
+  }
+]

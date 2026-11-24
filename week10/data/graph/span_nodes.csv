@@ -1,0 +1,45 @@
+﻿node_id,label
+SPAN,Paper
+Cheng Wan,Author
+Hongyuan Yu,Author
+Zhiqi Li,Author
+CVPRW 2024,Venue
+SISR,Task
+Efficient SR,Task
+SPAB,Module
+Parameter-free Attention,Method
+Symmetric Activation,Activation
+Residual Connection,Operation
+3x3 Convolution,Operation
+Elementwise Multiplication,Operation
+Concatenation,Operation
+Pixel Shuffle,Upsampler
+Feature Map H,Feature
+Attention Map V,Feature
+Pre-attention U,Feature
+DF2K,Dataset
+DIV2K,Dataset
+Flickr2K,Dataset
+LSDIR,Dataset
+Set5,Benchmark
+Set14,Benchmark
+BSD100,Benchmark
+Urban100,Benchmark
+Manga109,Benchmark
+PSNR,Metric
+SSIM,Metric
+Inference Runtime,Metric
+Parameter Count,Metric
+L1 Loss,Loss
+Adam,Optimizer
+NGswin,TeacherModel
+SPAN-S,Variant
+SPAN_nores,Ablation
+SPAN_noatt,Ablation
+SPAN_empty,Ablation
+SPAN_rep,Ablation
+NTIRE 2024 ESR Overall,Award
+NTIRE 2024 ESR Runtime,Award
+4x,Scale
+2x,Scale
+Six Blocks,Architecture

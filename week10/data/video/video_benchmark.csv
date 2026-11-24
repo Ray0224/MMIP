@@ -1,0 +1,9 @@
+﻿id,video,question,reference,followup
+1,silent_real,第一段無聲影片，撲克牌原本在哪裡？,左側,False
+2,silent_real,第一段無聲影片，撲克牌最後在哪裡？,右側,False
+3,silent_real,第一段無聲影片，撲克牌如何移動？,右側,False
+4,silent_real,那它原本在哪裡？,左側,True
+5,spoken_real,第二段有聲影片，撲克牌原本在哪裡？,左側,False
+6,spoken_real,第二段有聲影片，撲克牌最後在哪裡？,右側,False
+7,spoken_real,第二段有聲影片，撲克牌如何移動？,右側,False
+8,spoken_real,那它原本在哪裡？,左側,True

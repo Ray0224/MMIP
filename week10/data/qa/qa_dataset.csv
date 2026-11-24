@@ -1,0 +1,325 @@
+﻿id,fact_id,topic,question,answer,source_file,source_page,source_text,is_paraphrase
+QA001-1,F001,RAG全名,RAG 的完整英文名稱是什麼？,RAG 是 Retrieval-Augmented Generation，中文為檢索增強生成。,data/source/MMIP_Week10_V4.pdf,4,RAG 是 Retrieval-Augmented Generation，中文為檢索增強生成。,False
+QA001-2,F001,RAG全名,請依據第十週教材說明「RAG全名」的定義或主要重點。,RAG 是 Retrieval-Augmented Generation，中文為檢索增強生成。,data/source/MMIP_Week10_V4.pdf,4,RAG 是 Retrieval-Augmented Generation，中文為檢索增強生成。,True
+QA001-3,F001,RAG全名,我想知道RAG全名在這堂 RAG 課程中代表什麼？,RAG 是 Retrieval-Augmented Generation，中文為檢索增強生成。,data/source/MMIP_Week10_V4.pdf,4,RAG 是 Retrieval-Augmented Generation，中文為檢索增強生成。,True
+QA001-4,F001,RAG全名,老師在第 4 頁提到RAG全名，內容是什麼？,RAG 是 Retrieval-Augmented Generation，中文為檢索增強生成。,data/source/MMIP_Week10_V4.pdf,4,RAG 是 Retrieval-Augmented Generation，中文為檢索增強生成。,True
+QA002-1,F002,RAG專業問題,為什麼專業領域問答需要 RAG？,RAG 可補充模型原有參數知識不足的專業資料。,data/source/MMIP_Week10_V4.pdf,5,RAG 可補充模型原有參數知識不足的專業資料。,False
+QA002-2,F002,RAG專業問題,請依據第十週教材說明「RAG專業問題」的定義或主要重點。,RAG 可補充模型原有參數知識不足的專業資料。,data/source/MMIP_Week10_V4.pdf,5,RAG 可補充模型原有參數知識不足的專業資料。,True
+QA002-3,F002,RAG專業問題,我想知道RAG專業問題在這堂 RAG 課程中代表什麼？,RAG 可補充模型原有參數知識不足的專業資料。,data/source/MMIP_Week10_V4.pdf,5,RAG 可補充模型原有參數知識不足的專業資料。,True
+QA002-4,F002,RAG專業問題,老師在第 5 頁提到RAG專業問題，內容是什麼？,RAG 可補充模型原有參數知識不足的專業資料。,data/source/MMIP_Week10_V4.pdf,5,RAG 可補充模型原有參數知識不足的專業資料。,True
+QA003-1,F003,RAG最新資訊,RAG 如何改善知識截止問題？,RAG 可取用外部更新的知識，降低模型知識截止造成的問題。,data/source/MMIP_Week10_V4.pdf,5,RAG 可取用外部更新的知識，降低模型知識截止造成的問題。,False
+QA003-2,F003,RAG最新資訊,請依據第十週教材說明「RAG最新資訊」的定義或主要重點。,RAG 可取用外部更新的知識，降低模型知識截止造成的問題。,data/source/MMIP_Week10_V4.pdf,5,RAG 可取用外部更新的知識，降低模型知識截止造成的問題。,True
+QA003-3,F003,RAG最新資訊,我想知道RAG最新資訊在這堂 RAG 課程中代表什麼？,RAG 可取用外部更新的知識，降低模型知識截止造成的問題。,data/source/MMIP_Week10_V4.pdf,5,RAG 可取用外部更新的知識，降低模型知識截止造成的問題。,True
+QA003-4,F003,RAG最新資訊,老師在第 5 頁提到RAG最新資訊，內容是什麼？,RAG 可取用外部更新的知識，降低模型知識截止造成的問題。,data/source/MMIP_Week10_V4.pdf,5,RAG 可取用外部更新的知識，降低模型知識截止造成的問題。,True
+QA004-1,F004,RAG幻覺,RAG 對幻覺問題有什麼幫助？,RAG 可提供檢索證據降低幻覺風險，但不能保證完全沒有幻覺。,data/source/MMIP_Week10_V4.pdf,5,RAG 可提供檢索證據降低幻覺風險，但不能保證完全沒有幻覺。,False
+QA004-2,F004,RAG幻覺,請依據第十週教材說明「RAG幻覺」的定義或主要重點。,RAG 可提供檢索證據降低幻覺風險，但不能保證完全沒有幻覺。,data/source/MMIP_Week10_V4.pdf,5,RAG 可提供檢索證據降低幻覺風險，但不能保證完全沒有幻覺。,True
+QA004-3,F004,RAG幻覺,我想知道RAG幻覺在這堂 RAG 課程中代表什麼？,RAG 可提供檢索證據降低幻覺風險，但不能保證完全沒有幻覺。,data/source/MMIP_Week10_V4.pdf,5,RAG 可提供檢索證據降低幻覺風險，但不能保證完全沒有幻覺。,True
+QA004-4,F004,RAG幻覺,老師在第 5 頁提到RAG幻覺，內容是什麼？,RAG 可提供檢索證據降低幻覺風險，但不能保證完全沒有幻覺。,data/source/MMIP_Week10_V4.pdf,5,RAG 可提供檢索證據降低幻覺風險，但不能保證完全沒有幻覺。,True
+QA005-1,F005,RAG來源,為何 RAG 答案需要 Reference？,RAG 可附上參考文件與頁碼作為回答來源。,data/source/MMIP_Week10_V4.pdf,5,RAG 可附上參考文件與頁碼作為回答來源。,False
+QA005-2,F005,RAG來源,請依據第十週教材說明「RAG來源」的定義或主要重點。,RAG 可附上參考文件與頁碼作為回答來源。,data/source/MMIP_Week10_V4.pdf,5,RAG 可附上參考文件與頁碼作為回答來源。,True
+QA005-3,F005,RAG來源,我想知道RAG來源在這堂 RAG 課程中代表什麼？,RAG 可附上參考文件與頁碼作為回答來源。,data/source/MMIP_Week10_V4.pdf,5,RAG 可附上參考文件與頁碼作為回答來源。,True
+QA005-4,F005,RAG來源,老師在第 5 頁提到RAG來源，內容是什麼？,RAG 可附上參考文件與頁碼作為回答來源。,data/source/MMIP_Week10_V4.pdf,5,RAG 可附上參考文件與頁碼作為回答來源。,True
+QA006-1,F006,事實錯誤,為什麼需要處理 LLM 的事實錯誤？,模型即使規模增加，仍可能發生 factual errors。,data/source/MMIP_Week10_V4.pdf,6,模型即使規模增加，仍可能發生 factual errors。,False
+QA006-2,F006,事實錯誤,請依據第十週教材說明「事實錯誤」的定義或主要重點。,模型即使規模增加，仍可能發生 factual errors。,data/source/MMIP_Week10_V4.pdf,6,模型即使規模增加，仍可能發生 factual errors。,True
+QA006-3,F006,事實錯誤,我想知道事實錯誤在這堂 RAG 課程中代表什麼？,模型即使規模增加，仍可能發生 factual errors。,data/source/MMIP_Week10_V4.pdf,6,模型即使規模增加，仍可能發生 factual errors。,True
+QA006-4,F006,事實錯誤,老師在第 6 頁提到事實錯誤，內容是什麼？,模型即使規模增加，仍可能發生 factual errors。,data/source/MMIP_Week10_V4.pdf,6,模型即使規模增加，仍可能發生 factual errors。,True
+QA007-1,F007,Embedding模型,Embedding Model 在檢索中負責什麼？,Embedding Model 可將文字轉換成向量表示，以比較語意接近程度。,data/source/MMIP_Week10_V4.pdf,7,Embedding Model 可將文字轉換成向量表示，以比較語意接近程度。,False
+QA007-2,F007,Embedding模型,請依據第十週教材說明「Embedding模型」的定義或主要重點。,Embedding Model 可將文字轉換成向量表示，以比較語意接近程度。,data/source/MMIP_Week10_V4.pdf,7,Embedding Model 可將文字轉換成向量表示，以比較語意接近程度。,True
+QA007-3,F007,Embedding模型,我想知道Embedding模型在這堂 RAG 課程中代表什麼？,Embedding Model 可將文字轉換成向量表示，以比較語意接近程度。,data/source/MMIP_Week10_V4.pdf,7,Embedding Model 可將文字轉換成向量表示，以比較語意接近程度。,True
+QA007-4,F007,Embedding模型,老師在第 7 頁提到Embedding模型，內容是什麼？,Embedding Model 可將文字轉換成向量表示，以比較語意接近程度。,data/source/MMIP_Week10_V4.pdf,7,Embedding Model 可將文字轉換成向量表示，以比較語意接近程度。,True
+QA008-1,F008,外部知識,RAG 的外部知識原始來源是什麼？,Documents 是 RAG 第一階段的 External Knowledge 來源。,data/source/MMIP_Week10_V4.pdf,8,Documents 是 RAG 第一階段的 External Knowledge 來源。,False
+QA008-2,F008,外部知識,請依據第十週教材說明「外部知識」的定義或主要重點。,Documents 是 RAG 第一階段的 External Knowledge 來源。,data/source/MMIP_Week10_V4.pdf,8,Documents 是 RAG 第一階段的 External Knowledge 來源。,True
+QA008-3,F008,外部知識,我想知道外部知識在這堂 RAG 課程中代表什麼？,Documents 是 RAG 第一階段的 External Knowledge 來源。,data/source/MMIP_Week10_V4.pdf,8,Documents 是 RAG 第一階段的 External Knowledge 來源。,True
+QA008-4,F008,外部知識,老師在第 8 頁提到外部知識，內容是什麼？,Documents 是 RAG 第一階段的 External Knowledge 來源。,data/source/MMIP_Week10_V4.pdf,8,Documents 是 RAG 第一階段的 External Knowledge 來源。,True
+QA009-1,F009,Chunk,為什麼 RAG 要把文件切成 Chunks？,文件會先被切為多個 Chunks，再建立向量。,data/source/MMIP_Week10_V4.pdf,8,文件會先被切為多個 Chunks，再建立向量。,False
+QA009-2,F009,Chunk,請依據第十週教材說明「Chunk」的定義或主要重點。,文件會先被切為多個 Chunks，再建立向量。,data/source/MMIP_Week10_V4.pdf,8,文件會先被切為多個 Chunks，再建立向量。,True
+QA009-3,F009,Chunk,我想知道Chunk在這堂 RAG 課程中代表什麼？,文件會先被切為多個 Chunks，再建立向量。,data/source/MMIP_Week10_V4.pdf,8,文件會先被切為多個 Chunks，再建立向量。,True
+QA009-4,F009,Chunk,老師在第 8 頁提到Chunk，內容是什麼？,文件會先被切為多個 Chunks，再建立向量。,data/source/MMIP_Week10_V4.pdf,8,文件會先被切為多個 Chunks，再建立向量。,True
+QA010-1,F010,向量索引,RAG 的離線數位化階段做什麼？,第一階段將 Chunks 經過 Embedding Model 轉為向量索引。,data/source/MMIP_Week10_V4.pdf,8,第一階段將 Chunks 經過 Embedding Model 轉為向量索引。,False
+QA010-2,F010,向量索引,請依據第十週教材說明「向量索引」的定義或主要重點。,第一階段將 Chunks 經過 Embedding Model 轉為向量索引。,data/source/MMIP_Week10_V4.pdf,8,第一階段將 Chunks 經過 Embedding Model 轉為向量索引。,True
+QA010-3,F010,向量索引,我想知道向量索引在這堂 RAG 課程中代表什麼？,第一階段將 Chunks 經過 Embedding Model 轉為向量索引。,data/source/MMIP_Week10_V4.pdf,8,第一階段將 Chunks 經過 Embedding Model 轉為向量索引。,True
+QA010-4,F010,向量索引,老師在第 8 頁提到向量索引，內容是什麼？,第一階段將 Chunks 經過 Embedding Model 轉為向量索引。,data/source/MMIP_Week10_V4.pdf,8,第一階段將 Chunks 經過 Embedding Model 轉為向量索引。,True
+QA011-1,F011,同一Embedding,Query 與 Chunk 為何使用同一個 Embedding Model？,Query 和 Chunk 在基本架構中使用相同的 Embedding Model，以確保向量可比較。,data/source/MMIP_Week10_V4.pdf,9,Query 和 Chunk 在基本架構中使用相同的 Embedding Model，以確保向量可比較。,False
+QA011-2,F011,同一Embedding,請依據第十週教材說明「同一Embedding」的定義或主要重點。,Query 和 Chunk 在基本架構中使用相同的 Embedding Model，以確保向量可比較。,data/source/MMIP_Week10_V4.pdf,9,Query 和 Chunk 在基本架構中使用相同的 Embedding Model，以確保向量可比較。,True
+QA011-3,F011,同一Embedding,我想知道同一Embedding在這堂 RAG 課程中代表什麼？,Query 和 Chunk 在基本架構中使用相同的 Embedding Model，以確保向量可比較。,data/source/MMIP_Week10_V4.pdf,9,Query 和 Chunk 在基本架構中使用相同的 Embedding Model，以確保向量可比較。,True
+QA011-4,F011,同一Embedding,老師在第 9 頁提到同一Embedding，內容是什麼？,Query 和 Chunk 在基本架構中使用相同的 Embedding Model，以確保向量可比較。,data/source/MMIP_Week10_V4.pdf,9,Query 和 Chunk 在基本架構中使用相同的 Embedding Model，以確保向量可比較。,True
+QA012-1,F012,相似度檢索,RAG 如何由 Query 找出相關 Chunks？,Query 向量與資料庫向量計算相似度，再選取最相關的 Chunks。,data/source/MMIP_Week10_V4.pdf,9,Query 向量與資料庫向量計算相似度，再選取最相關的 Chunks。,False
+QA012-2,F012,相似度檢索,請依據第十週教材說明「相似度檢索」的定義或主要重點。,Query 向量與資料庫向量計算相似度，再選取最相關的 Chunks。,data/source/MMIP_Week10_V4.pdf,9,Query 向量與資料庫向量計算相似度，再選取最相關的 Chunks。,True
+QA012-3,F012,相似度檢索,我想知道相似度檢索在這堂 RAG 課程中代表什麼？,Query 向量與資料庫向量計算相似度，再選取最相關的 Chunks。,data/source/MMIP_Week10_V4.pdf,9,Query 向量與資料庫向量計算相似度，再選取最相關的 Chunks。,True
+QA012-4,F012,相似度檢索,老師在第 9 頁提到相似度檢索，內容是什麼？,Query 向量與資料庫向量計算相似度，再選取最相關的 Chunks。,data/source/MMIP_Week10_V4.pdf,9,Query 向量與資料庫向量計算相似度，再選取最相關的 Chunks。,True
+QA013-1,F013,Top-K,RAG 中 Top-K 的意義是什麼？,Top-K 表示檢索出的前 K 個候選段落。,data/source/MMIP_Week10_V4.pdf,9,Top-K 表示檢索出的前 K 個候選段落。,False
+QA013-2,F013,Top-K,請依據第十週教材說明「Top-K」的定義或主要重點。,Top-K 表示檢索出的前 K 個候選段落。,data/source/MMIP_Week10_V4.pdf,9,Top-K 表示檢索出的前 K 個候選段落。,True
+QA013-3,F013,Top-K,我想知道Top-K在這堂 RAG 課程中代表什麼？,Top-K 表示檢索出的前 K 個候選段落。,data/source/MMIP_Week10_V4.pdf,9,Top-K 表示檢索出的前 K 個候選段落。,True
+QA013-4,F013,Top-K,老師在第 9 頁提到Top-K，內容是什麼？,Top-K 表示檢索出的前 K 個候選段落。,data/source/MMIP_Week10_V4.pdf,9,Top-K 表示檢索出的前 K 個候選段落。,True
+QA014-1,F014,System Prompt,LLM 最後整合了哪些輸入？,System Prompt 可以和多輪對話歷史、Query、檢索 Context 一同提供給 LLM。,data/source/MMIP_Week10_V4.pdf,9,System Prompt 可以和多輪對話歷史、Query、檢索 Context 一同提供給 LLM。,False
+QA014-2,F014,System Prompt,請依據第十週教材說明「System Prompt」的定義或主要重點。,System Prompt 可以和多輪對話歷史、Query、檢索 Context 一同提供給 LLM。,data/source/MMIP_Week10_V4.pdf,9,System Prompt 可以和多輪對話歷史、Query、檢索 Context 一同提供給 LLM。,True
+QA014-3,F014,System Prompt,我想知道System Prompt在這堂 RAG 課程中代表什麼？,System Prompt 可以和多輪對話歷史、Query、檢索 Context 一同提供給 LLM。,data/source/MMIP_Week10_V4.pdf,9,System Prompt 可以和多輪對話歷史、Query、檢索 Context 一同提供給 LLM。,True
+QA014-4,F014,System Prompt,老師在第 9 頁提到System Prompt，內容是什麼？,System Prompt 可以和多輪對話歷史、Query、檢索 Context 一同提供給 LLM。,data/source/MMIP_Week10_V4.pdf,9,System Prompt 可以和多輪對話歷史、Query、檢索 Context 一同提供給 LLM。,True
+QA015-1,F015,Reference metadata,如何維持 RAG 的頁碼與來源資訊？,Chunk 可以保留來源與頁碼 Metadata，回答之後再附上 Reference。,data/source/MMIP_Week10_V4.pdf,9,Chunk 可以保留來源與頁碼 Metadata，回答之後再附上 Reference。,False
+QA015-2,F015,Reference metadata,請依據第十週教材說明「Reference metadata」的定義或主要重點。,Chunk 可以保留來源與頁碼 Metadata，回答之後再附上 Reference。,data/source/MMIP_Week10_V4.pdf,9,Chunk 可以保留來源與頁碼 Metadata，回答之後再附上 Reference。,True
+QA015-3,F015,Reference metadata,我想知道Reference metadata在這堂 RAG 課程中代表什麼？,Chunk 可以保留來源與頁碼 Metadata，回答之後再附上 Reference。,data/source/MMIP_Week10_V4.pdf,9,Chunk 可以保留來源與頁碼 Metadata，回答之後再附上 Reference。,True
+QA015-4,F015,Reference metadata,老師在第 9 頁提到Reference metadata，內容是什麼？,Chunk 可以保留來源與頁碼 Metadata，回答之後再附上 Reference。,data/source/MMIP_Week10_V4.pdf,9,Chunk 可以保留來源與頁碼 Metadata，回答之後再附上 Reference。,True
+QA016-1,F016,Hit Rate,什麼是 Hit Rate@K？,Hit Rate@K 評估前 K 個檢索結果中是否包含正確段落。,data/source/MMIP_Week10_V4.pdf,10,Hit Rate@K 評估前 K 個檢索結果中是否包含正確段落。,False
+QA016-2,F016,Hit Rate,請依據第十週教材說明「Hit Rate」的定義或主要重點。,Hit Rate@K 評估前 K 個檢索結果中是否包含正確段落。,data/source/MMIP_Week10_V4.pdf,10,Hit Rate@K 評估前 K 個檢索結果中是否包含正確段落。,True
+QA016-3,F016,Hit Rate,我想知道Hit Rate在這堂 RAG 課程中代表什麼？,Hit Rate@K 評估前 K 個檢索結果中是否包含正確段落。,data/source/MMIP_Week10_V4.pdf,10,Hit Rate@K 評估前 K 個檢索結果中是否包含正確段落。,True
+QA016-4,F016,Hit Rate,老師在第 10 頁提到Hit Rate，內容是什麼？,Hit Rate@K 評估前 K 個檢索結果中是否包含正確段落。,data/source/MMIP_Week10_V4.pdf,10,Hit Rate@K 評估前 K 個檢索結果中是否包含正確段落。,True
+QA017-1,F017,MRR,MRR 如何對檢索排名計分？,MRR 使用正確結果排名倒數的平均，排名第 1 得 1 分，第 2 得 0.5 分。,data/source/MMIP_Week10_V4.pdf,10,MRR 使用正確結果排名倒數的平均，排名第 1 得 1 分，第 2 得 0.5 分。,False
+QA017-2,F017,MRR,請依據第十週教材說明「MRR」的定義或主要重點。,MRR 使用正確結果排名倒數的平均，排名第 1 得 1 分，第 2 得 0.5 分。,data/source/MMIP_Week10_V4.pdf,10,MRR 使用正確結果排名倒數的平均，排名第 1 得 1 分，第 2 得 0.5 分。,True
+QA017-3,F017,MRR,我想知道MRR在這堂 RAG 課程中代表什麼？,MRR 使用正確結果排名倒數的平均，排名第 1 得 1 分，第 2 得 0.5 分。,data/source/MMIP_Week10_V4.pdf,10,MRR 使用正確結果排名倒數的平均，排名第 1 得 1 分，第 2 得 0.5 分。,True
+QA017-4,F017,MRR,老師在第 10 頁提到MRR，內容是什麼？,MRR 使用正確結果排名倒數的平均，排名第 1 得 1 分，第 2 得 0.5 分。,data/source/MMIP_Week10_V4.pdf,10,MRR 使用正確結果排名倒數的平均，排名第 1 得 1 分，第 2 得 0.5 分。,True
+QA018-1,F018,繁體中文Embedding,為何需要評測繁中 Embedding 模型？,繁中檢索能力會隨 Embedding 模型與語言資料而有所不同，應做實測。,data/source/MMIP_Week10_V4.pdf,10,繁中檢索能力會隨 Embedding 模型與語言資料而有所不同，應做實測。,False
+QA018-2,F018,繁體中文Embedding,請依據第十週教材說明「繁體中文Embedding」的定義或主要重點。,繁中檢索能力會隨 Embedding 模型與語言資料而有所不同，應做實測。,data/source/MMIP_Week10_V4.pdf,10,繁中檢索能力會隨 Embedding 模型與語言資料而有所不同，應做實測。,True
+QA018-3,F018,繁體中文Embedding,我想知道繁體中文Embedding在這堂 RAG 課程中代表什麼？,繁中檢索能力會隨 Embedding 模型與語言資料而有所不同，應做實測。,data/source/MMIP_Week10_V4.pdf,10,繁中檢索能力會隨 Embedding 模型與語言資料而有所不同，應做實測。,True
+QA018-4,F018,繁體中文Embedding,老師在第 10 頁提到繁體中文Embedding，內容是什麼？,繁中檢索能力會隨 Embedding 模型與語言資料而有所不同，應做實測。,data/source/MMIP_Week10_V4.pdf,10,繁中檢索能力會隨 Embedding 模型與語言資料而有所不同，應做實測。,True
+QA019-1,F019,Chunk Size,Chunk Size 大小會帶來什麼問題？,Chunk Size 會影響關鍵資訊是否被稀釋或切斷，應根據題型實驗。,data/source/MMIP_Week10_V4.pdf,12,Chunk Size 會影響關鍵資訊是否被稀釋或切斷，應根據題型實驗。,False
+QA019-2,F019,Chunk Size,請依據第十週教材說明「Chunk Size」的定義或主要重點。,Chunk Size 會影響關鍵資訊是否被稀釋或切斷，應根據題型實驗。,data/source/MMIP_Week10_V4.pdf,12,Chunk Size 會影響關鍵資訊是否被稀釋或切斷，應根據題型實驗。,True
+QA019-3,F019,Chunk Size,我想知道Chunk Size在這堂 RAG 課程中代表什麼？,Chunk Size 會影響關鍵資訊是否被稀釋或切斷，應根據題型實驗。,data/source/MMIP_Week10_V4.pdf,12,Chunk Size 會影響關鍵資訊是否被稀釋或切斷，應根據題型實驗。,True
+QA019-4,F019,Chunk Size,老師在第 12 頁提到Chunk Size，內容是什麼？,Chunk Size 會影響關鍵資訊是否被稀釋或切斷，應根據題型實驗。,data/source/MMIP_Week10_V4.pdf,12,Chunk Size 會影響關鍵資訊是否被稀釋或切斷，應根據題型實驗。,True
+QA020-1,F020,Overlap Size,什麼是 Overlap Size？,Overlap Size 是相鄰 Chunks 之間的重疊長度。,data/source/MMIP_Week10_V4.pdf,12,Overlap Size 是相鄰 Chunks 之間的重疊長度。,False
+QA020-2,F020,Overlap Size,請依據第十週教材說明「Overlap Size」的定義或主要重點。,Overlap Size 是相鄰 Chunks 之間的重疊長度。,data/source/MMIP_Week10_V4.pdf,12,Overlap Size 是相鄰 Chunks 之間的重疊長度。,True
+QA020-3,F020,Overlap Size,我想知道Overlap Size在這堂 RAG 課程中代表什麼？,Overlap Size 是相鄰 Chunks 之間的重疊長度。,data/source/MMIP_Week10_V4.pdf,12,Overlap Size 是相鄰 Chunks 之間的重疊長度。,True
+QA020-4,F020,Overlap Size,老師在第 12 頁提到Overlap Size，內容是什麼？,Overlap Size 是相鄰 Chunks 之間的重疊長度。,data/source/MMIP_Week10_V4.pdf,12,Overlap Size 是相鄰 Chunks 之間的重疊長度。,True
+QA021-1,F021,QA形式索引,為何先將文件轉成 QA Pair 再索引？,將知識整理為 QA Pair，並對問題 Q 建立 Embedding，有助匹配使用者問句。,data/source/MMIP_Week10_V4.pdf,12,將知識整理為 QA Pair，並對問題 Q 建立 Embedding，有助匹配使用者問句。,False
+QA021-2,F021,QA形式索引,請依據第十週教材說明「QA形式索引」的定義或主要重點。,將知識整理為 QA Pair，並對問題 Q 建立 Embedding，有助匹配使用者問句。,data/source/MMIP_Week10_V4.pdf,12,將知識整理為 QA Pair，並對問題 Q 建立 Embedding，有助匹配使用者問句。,True
+QA021-3,F021,QA形式索引,我想知道QA形式索引在這堂 RAG 課程中代表什麼？,將知識整理為 QA Pair，並對問題 Q 建立 Embedding，有助匹配使用者問句。,data/source/MMIP_Week10_V4.pdf,12,將知識整理為 QA Pair，並對問題 Q 建立 Embedding，有助匹配使用者問句。,True
+QA021-4,F021,QA形式索引,老師在第 12 頁提到QA形式索引，內容是什麼？,將知識整理為 QA Pair，並對問題 Q 建立 Embedding，有助匹配使用者問句。,data/source/MMIP_Week10_V4.pdf,12,將知識整理為 QA Pair，並對問題 Q 建立 Embedding，有助匹配使用者問句。,True
+QA022-1,F022,5W1H泛化,QA Dataset 如何加入使用情境又兼顧泛化？,建立 QA 時加入 5W1H 使用情境，但問題應避免過度侷限單一實例。,data/source/MMIP_Week10_V4.pdf,12,建立 QA 時加入 5W1H 使用情境，但問題應避免過度侷限單一實例。,False
+QA022-2,F022,5W1H泛化,請依據第十週教材說明「5W1H泛化」的定義或主要重點。,建立 QA 時加入 5W1H 使用情境，但問題應避免過度侷限單一實例。,data/source/MMIP_Week10_V4.pdf,12,建立 QA 時加入 5W1H 使用情境，但問題應避免過度侷限單一實例。,True
+QA022-3,F022,5W1H泛化,我想知道5W1H泛化在這堂 RAG 課程中代表什麼？,建立 QA 時加入 5W1H 使用情境，但問題應避免過度侷限單一實例。,data/source/MMIP_Week10_V4.pdf,12,建立 QA 時加入 5W1H 使用情境，但問題應避免過度侷限單一實例。,True
+QA022-4,F022,5W1H泛化,老師在第 12 頁提到5W1H泛化，內容是什麼？,建立 QA 時加入 5W1H 使用情境，但問題應避免過度侷限單一實例。,data/source/MMIP_Week10_V4.pdf,12,建立 QA 時加入 5W1H 使用情境，但問題應避免過度侷限單一實例。,True
+QA023-1,F023,Chunk頁碼,怎麼讓 RAG 回答有頁碼依據？,每個 Chunk 可記錄來源頁數以追蹤 Reference。,data/source/MMIP_Week10_V4.pdf,12,每個 Chunk 可記錄來源頁數以追蹤 Reference。,False
+QA023-2,F023,Chunk頁碼,請依據第十週教材說明「Chunk頁碼」的定義或主要重點。,每個 Chunk 可記錄來源頁數以追蹤 Reference。,data/source/MMIP_Week10_V4.pdf,12,每個 Chunk 可記錄來源頁數以追蹤 Reference。,True
+QA023-3,F023,Chunk頁碼,我想知道Chunk頁碼在這堂 RAG 課程中代表什麼？,每個 Chunk 可記錄來源頁數以追蹤 Reference。,data/source/MMIP_Week10_V4.pdf,12,每個 Chunk 可記錄來源頁數以追蹤 Reference。,True
+QA023-4,F023,Chunk頁碼,老師在第 12 頁提到Chunk頁碼，內容是什麼？,每個 Chunk 可記錄來源頁數以追蹤 Reference。,data/source/MMIP_Week10_V4.pdf,12,每個 Chunk 可記錄來源頁數以追蹤 Reference。,True
+QA024-1,F024,非文字知識,哪些外部資料會讓文字 RAG 有挑戰？,圖片、影片、音訊是一般文字 RAG 需要額外處理的外部知識形式。,data/source/MMIP_Week10_V4.pdf,13,圖片、影片、音訊是一般文字 RAG 需要額外處理的外部知識形式。,False
+QA024-2,F024,非文字知識,請依據第十週教材說明「非文字知識」的定義或主要重點。,圖片、影片、音訊是一般文字 RAG 需要額外處理的外部知識形式。,data/source/MMIP_Week10_V4.pdf,13,圖片、影片、音訊是一般文字 RAG 需要額外處理的外部知識形式。,True
+QA024-3,F024,非文字知識,我想知道非文字知識在這堂 RAG 課程中代表什麼？,圖片、影片、音訊是一般文字 RAG 需要額外處理的外部知識形式。,data/source/MMIP_Week10_V4.pdf,13,圖片、影片、音訊是一般文字 RAG 需要額外處理的外部知識形式。,True
+QA024-4,F024,非文字知識,老師在第 13 頁提到非文字知識，內容是什麼？,圖片、影片、音訊是一般文字 RAG 需要額外處理的外部知識形式。,data/source/MMIP_Week10_V4.pdf,13,圖片、影片、音訊是一般文字 RAG 需要額外處理的外部知識形式。,True
+QA025-1,F025,檢索不相關,檢索取得不相關 Chunk 的風險是什麼？,向量相似度高的 Chunk 不一定真正回答了使用者問題。,data/source/MMIP_Week10_V4.pdf,13,向量相似度高的 Chunk 不一定真正回答了使用者問題。,False
+QA025-2,F025,檢索不相關,請依據第十週教材說明「檢索不相關」的定義或主要重點。,向量相似度高的 Chunk 不一定真正回答了使用者問題。,data/source/MMIP_Week10_V4.pdf,13,向量相似度高的 Chunk 不一定真正回答了使用者問題。,True
+QA025-3,F025,檢索不相關,我想知道檢索不相關在這堂 RAG 課程中代表什麼？,向量相似度高的 Chunk 不一定真正回答了使用者問題。,data/source/MMIP_Week10_V4.pdf,13,向量相似度高的 Chunk 不一定真正回答了使用者問題。,True
+QA025-4,F025,檢索不相關,老師在第 13 頁提到檢索不相關，內容是什麼？,向量相似度高的 Chunk 不一定真正回答了使用者問題。,data/source/MMIP_Week10_V4.pdf,13,向量相似度高的 Chunk 不一定真正回答了使用者問題。,True
+QA026-1,F026,表格QA挑戰,為何表格不一定適合全轉成 QA？,對行列組合較多的表格，單純轉成大量問答可能效率不佳。,data/source/MMIP_Week10_V4.pdf,13,對行列組合較多的表格，單純轉成大量問答可能效率不佳。,False
+QA026-2,F026,表格QA挑戰,請依據第十週教材說明「表格QA挑戰」的定義或主要重點。,對行列組合較多的表格，單純轉成大量問答可能效率不佳。,data/source/MMIP_Week10_V4.pdf,13,對行列組合較多的表格，單純轉成大量問答可能效率不佳。,True
+QA026-3,F026,表格QA挑戰,我想知道表格QA挑戰在這堂 RAG 課程中代表什麼？,對行列組合較多的表格，單純轉成大量問答可能效率不佳。,data/source/MMIP_Week10_V4.pdf,13,對行列組合較多的表格，單純轉成大量問答可能效率不佳。,True
+QA026-4,F026,表格QA挑戰,老師在第 13 頁提到表格QA挑戰，內容是什麼？,對行列組合較多的表格，單純轉成大量問答可能效率不佳。,data/source/MMIP_Week10_V4.pdf,13,對行列組合較多的表格，單純轉成大量問答可能效率不佳。,True
+QA027-1,F027,物理原理問題,為何推理型物理問題不適合逐題向量化？,一條物理定律能衍生許多問題，逐一建立所有問題的 Embedding 不實際。,data/source/MMIP_Week10_V4.pdf,14,一條物理定律能衍生許多問題，逐一建立所有問題的 Embedding 不實際。,False
+QA027-2,F027,物理原理問題,請依據第十週教材說明「物理原理問題」的定義或主要重點。,一條物理定律能衍生許多問題，逐一建立所有問題的 Embedding 不實際。,data/source/MMIP_Week10_V4.pdf,14,一條物理定律能衍生許多問題，逐一建立所有問題的 Embedding 不實際。,True
+QA027-3,F027,物理原理問題,我想知道物理原理問題在這堂 RAG 課程中代表什麼？,一條物理定律能衍生許多問題，逐一建立所有問題的 Embedding 不實際。,data/source/MMIP_Week10_V4.pdf,14,一條物理定律能衍生許多問題，逐一建立所有問題的 Embedding 不實際。,True
+QA027-4,F027,物理原理問題,老師在第 14 頁提到物理原理問題，內容是什麼？,一條物理定律能衍生許多問題，逐一建立所有問題的 Embedding 不實際。,data/source/MMIP_Week10_V4.pdf,14,一條物理定律能衍生許多問題，逐一建立所有問題的 Embedding 不實際。,True
+QA028-1,F028,使用者意圖,為什麼自然語句有時檢索不到正確答案？,使用者自然語句與知識庫標準問題可能在向量空間中不吻合。,data/source/MMIP_Week10_V4.pdf,15,使用者自然語句與知識庫標準問題可能在向量空間中不吻合。,False
+QA028-2,F028,使用者意圖,請依據第十週教材說明「使用者意圖」的定義或主要重點。,使用者自然語句與知識庫標準問題可能在向量空間中不吻合。,data/source/MMIP_Week10_V4.pdf,15,使用者自然語句與知識庫標準問題可能在向量空間中不吻合。,True
+QA028-3,F028,使用者意圖,我想知道使用者意圖在這堂 RAG 課程中代表什麼？,使用者自然語句與知識庫標準問題可能在向量空間中不吻合。,data/source/MMIP_Week10_V4.pdf,15,使用者自然語句與知識庫標準問題可能在向量空間中不吻合。,True
+QA028-4,F028,使用者意圖,老師在第 15 頁提到使用者意圖，內容是什麼？,使用者自然語句與知識庫標準問題可能在向量空間中不吻合。,data/source/MMIP_Week10_V4.pdf,15,使用者自然語句與知識庫標準問題可能在向量空間中不吻合。,True
+QA029-1,F029,Query Rewriting,Query Rewriting 會調整使用者問題的哪些部分？,Query Rewriting 可補足代名詞、改寫疑問句與調整語言。,data/source/MMIP_Week10_V4.pdf,16,Query Rewriting 可補足代名詞、改寫疑問句與調整語言。,False
+QA029-2,F029,Query Rewriting,請依據第十週教材說明「Query Rewriting」的定義或主要重點。,Query Rewriting 可補足代名詞、改寫疑問句與調整語言。,data/source/MMIP_Week10_V4.pdf,16,Query Rewriting 可補足代名詞、改寫疑問句與調整語言。,True
+QA029-3,F029,Query Rewriting,我想知道Query Rewriting在這堂 RAG 課程中代表什麼？,Query Rewriting 可補足代名詞、改寫疑問句與調整語言。,data/source/MMIP_Week10_V4.pdf,16,Query Rewriting 可補足代名詞、改寫疑問句與調整語言。,True
+QA029-4,F029,Query Rewriting,老師在第 16 頁提到Query Rewriting，內容是什麼？,Query Rewriting 可補足代名詞、改寫疑問句與調整語言。,data/source/MMIP_Week10_V4.pdf,16,Query Rewriting 可補足代名詞、改寫疑問句與調整語言。,True
+QA030-1,F030,Multi-Query,什麼是 Multi-Query？,Multi-Query 會將複合查詢拆成多個子問題，分別檢索。,data/source/MMIP_Week10_V4.pdf,16,Multi-Query 會將複合查詢拆成多個子問題，分別檢索。,False
+QA030-2,F030,Multi-Query,請依據第十週教材說明「Multi-Query」的定義或主要重點。,Multi-Query 會將複合查詢拆成多個子問題，分別檢索。,data/source/MMIP_Week10_V4.pdf,16,Multi-Query 會將複合查詢拆成多個子問題，分別檢索。,True
+QA030-3,F030,Multi-Query,我想知道Multi-Query在這堂 RAG 課程中代表什麼？,Multi-Query 會將複合查詢拆成多個子問題，分別檢索。,data/source/MMIP_Week10_V4.pdf,16,Multi-Query 會將複合查詢拆成多個子問題，分別檢索。,True
+QA030-4,F030,Multi-Query,老師在第 16 頁提到Multi-Query，內容是什麼？,Multi-Query 會將複合查詢拆成多個子問題，分別檢索。,data/source/MMIP_Week10_V4.pdf,16,Multi-Query 會將複合查詢拆成多個子問題，分別檢索。,True
+QA031-1,F031,Step-Back,Step-Back Prompting 的操作概念是什麼？,Step-Back Prompting 先將具體問題抽象成高層原理，再推理回答。,data/source/MMIP_Week10_V4.pdf,16,Step-Back Prompting 先將具體問題抽象成高層原理，再推理回答。,False
+QA031-2,F031,Step-Back,請依據第十週教材說明「Step-Back」的定義或主要重點。,Step-Back Prompting 先將具體問題抽象成高層原理，再推理回答。,data/source/MMIP_Week10_V4.pdf,16,Step-Back Prompting 先將具體問題抽象成高層原理，再推理回答。,True
+QA031-3,F031,Step-Back,我想知道Step-Back在這堂 RAG 課程中代表什麼？,Step-Back Prompting 先將具體問題抽象成高層原理，再推理回答。,data/source/MMIP_Week10_V4.pdf,16,Step-Back Prompting 先將具體問題抽象成高層原理，再推理回答。,True
+QA031-4,F031,Step-Back,老師在第 16 頁提到Step-Back，內容是什麼？,Step-Back Prompting 先將具體問題抽象成高層原理，再推理回答。,data/source/MMIP_Week10_V4.pdf,16,Step-Back Prompting 先將具體問題抽象成高層原理，再推理回答。,True
+QA032-1,F032,Step-Back限制,Step-Back 是否保證檢索成功？,Step-Back 主要改善推理，並不保證向量資料庫一定有對應的知識。,data/source/MMIP_Week10_V4.pdf,16,Step-Back 主要改善推理，並不保證向量資料庫一定有對應的知識。,False
+QA032-2,F032,Step-Back限制,請依據第十週教材說明「Step-Back限制」的定義或主要重點。,Step-Back 主要改善推理，並不保證向量資料庫一定有對應的知識。,data/source/MMIP_Week10_V4.pdf,16,Step-Back 主要改善推理，並不保證向量資料庫一定有對應的知識。,True
+QA032-3,F032,Step-Back限制,我想知道Step-Back限制在這堂 RAG 課程中代表什麼？,Step-Back 主要改善推理，並不保證向量資料庫一定有對應的知識。,data/source/MMIP_Week10_V4.pdf,16,Step-Back 主要改善推理，並不保證向量資料庫一定有對應的知識。,True
+QA032-4,F032,Step-Back限制,老師在第 16 頁提到Step-Back限制，內容是什麼？,Step-Back 主要改善推理，並不保證向量資料庫一定有對應的知識。,data/source/MMIP_Week10_V4.pdf,16,Step-Back 主要改善推理，並不保證向量資料庫一定有對應的知識。,True
+QA033-1,F033,Step-Back示例,Step-Back 在理想氣體題中如何使用？,理想氣體的推理可以先找出 PV=nRT，再依照溫度與體積比例推導壓力。,data/source/MMIP_Week10_V4.pdf,18,理想氣體的推理可以先找出 PV=nRT，再依照溫度與體積比例推導壓力。,False
+QA033-2,F033,Step-Back示例,請依據第十週教材說明「Step-Back示例」的定義或主要重點。,理想氣體的推理可以先找出 PV=nRT，再依照溫度與體積比例推導壓力。,data/source/MMIP_Week10_V4.pdf,18,理想氣體的推理可以先找出 PV=nRT，再依照溫度與體積比例推導壓力。,True
+QA033-3,F033,Step-Back示例,我想知道Step-Back示例在這堂 RAG 課程中代表什麼？,理想氣體的推理可以先找出 PV=nRT，再依照溫度與體積比例推導壓力。,data/source/MMIP_Week10_V4.pdf,18,理想氣體的推理可以先找出 PV=nRT，再依照溫度與體積比例推導壓力。,True
+QA033-4,F033,Step-Back示例,老師在第 18 頁提到Step-Back示例，內容是什麼？,理想氣體的推理可以先找出 PV=nRT，再依照溫度與體積比例推導壓力。,data/source/MMIP_Week10_V4.pdf,18,理想氣體的推理可以先找出 PV=nRT，再依照溫度與體積比例推導壓力。,True
+QA034-1,F034,兩階段檢索,什麼是 Two-Stage Retrieval？,兩階段檢索先快速取大量候選，再以 Re-Ranker 重新排序。,data/source/MMIP_Week10_V4.pdf,26,兩階段檢索先快速取大量候選，再以 Re-Ranker 重新排序。,False
+QA034-2,F034,兩階段檢索,請依據第十週教材說明「兩階段檢索」的定義或主要重點。,兩階段檢索先快速取大量候選，再以 Re-Ranker 重新排序。,data/source/MMIP_Week10_V4.pdf,26,兩階段檢索先快速取大量候選，再以 Re-Ranker 重新排序。,True
+QA034-3,F034,兩階段檢索,我想知道兩階段檢索在這堂 RAG 課程中代表什麼？,兩階段檢索先快速取大量候選，再以 Re-Ranker 重新排序。,data/source/MMIP_Week10_V4.pdf,26,兩階段檢索先快速取大量候選，再以 Re-Ranker 重新排序。,True
+QA034-4,F034,兩階段檢索,老師在第 26 頁提到兩階段檢索，內容是什麼？,兩階段檢索先快速取大量候選，再以 Re-Ranker 重新排序。,data/source/MMIP_Week10_V4.pdf,26,兩階段檢索先快速取大量候選，再以 Re-Ranker 重新排序。,True
+QA035-1,F035,Re-Ranker目的,Re-Ranker 在 RAG 中做什麼？,Re-Ranker 對 Query 與候選 Chunk 重新估計相關性，讓最合適段落排前面。,data/source/MMIP_Week10_V4.pdf,23,Re-Ranker 對 Query 與候選 Chunk 重新估計相關性，讓最合適段落排前面。,False
+QA035-2,F035,Re-Ranker目的,請依據第十週教材說明「Re-Ranker目的」的定義或主要重點。,Re-Ranker 對 Query 與候選 Chunk 重新估計相關性，讓最合適段落排前面。,data/source/MMIP_Week10_V4.pdf,23,Re-Ranker 對 Query 與候選 Chunk 重新估計相關性，讓最合適段落排前面。,True
+QA035-3,F035,Re-Ranker目的,我想知道Re-Ranker目的在這堂 RAG 課程中代表什麼？,Re-Ranker 對 Query 與候選 Chunk 重新估計相關性，讓最合適段落排前面。,data/source/MMIP_Week10_V4.pdf,23,Re-Ranker 對 Query 與候選 Chunk 重新估計相關性，讓最合適段落排前面。,True
+QA035-4,F035,Re-Ranker目的,老師在第 23 頁提到Re-Ranker目的，內容是什麼？,Re-Ranker 對 Query 與候選 Chunk 重新估計相關性，讓最合適段落排前面。,data/source/MMIP_Week10_V4.pdf,23,Re-Ranker 對 Query 與候選 Chunk 重新估計相關性，讓最合適段落排前面。,True
+QA036-1,F036,Cross-Encoder輸入,Cross-Encoder 如何放入 Query 和 Chunk？,Cross-Encoder 可接收 [CLS] Query [SEP] Chunk [SEP]，共同編碼後產生相關分數。,data/source/MMIP_Week10_V4.pdf,24,Cross-Encoder 可接收 [CLS] Query [SEP] Chunk [SEP]，共同編碼後產生相關分數。,False
+QA036-2,F036,Cross-Encoder輸入,請依據第十週教材說明「Cross-Encoder輸入」的定義或主要重點。,Cross-Encoder 可接收 [CLS] Query [SEP] Chunk [SEP]，共同編碼後產生相關分數。,data/source/MMIP_Week10_V4.pdf,24,Cross-Encoder 可接收 [CLS] Query [SEP] Chunk [SEP]，共同編碼後產生相關分數。,True
+QA036-3,F036,Cross-Encoder輸入,我想知道Cross-Encoder輸入在這堂 RAG 課程中代表什麼？,Cross-Encoder 可接收 [CLS] Query [SEP] Chunk [SEP]，共同編碼後產生相關分數。,data/source/MMIP_Week10_V4.pdf,24,Cross-Encoder 可接收 [CLS] Query [SEP] Chunk [SEP]，共同編碼後產生相關分數。,True
+QA036-4,F036,Cross-Encoder輸入,老師在第 24 頁提到Cross-Encoder輸入，內容是什麼？,Cross-Encoder 可接收 [CLS] Query [SEP] Chunk [SEP]，共同編碼後產生相關分數。,data/source/MMIP_Week10_V4.pdf,24,Cross-Encoder 可接收 [CLS] Query [SEP] Chunk [SEP]，共同編碼後產生相關分數。,True
+QA037-1,F037,Re-Ranker Top-N,Re-Ranker 如何選出最終供 LLM 使用的 Chunks？,先取 Top-K 候選重新評分，再取 Top-N 給 LLM 作為外部知識。,data/source/MMIP_Week10_V4.pdf,25,先取 Top-K 候選重新評分，再取 Top-N 給 LLM 作為外部知識。,False
+QA037-2,F037,Re-Ranker Top-N,請依據第十週教材說明「Re-Ranker Top-N」的定義或主要重點。,先取 Top-K 候選重新評分，再取 Top-N 給 LLM 作為外部知識。,data/source/MMIP_Week10_V4.pdf,25,先取 Top-K 候選重新評分，再取 Top-N 給 LLM 作為外部知識。,True
+QA037-3,F037,Re-Ranker Top-N,我想知道Re-Ranker Top-N在這堂 RAG 課程中代表什麼？,先取 Top-K 候選重新評分，再取 Top-N 給 LLM 作為外部知識。,data/source/MMIP_Week10_V4.pdf,25,先取 Top-K 候選重新評分，再取 Top-N 給 LLM 作為外部知識。,True
+QA037-4,F037,Re-Ranker Top-N,老師在第 25 頁提到Re-Ranker Top-N，內容是什麼？,先取 Top-K 候選重新評分，再取 Top-N 給 LLM 作為外部知識。,data/source/MMIP_Week10_V4.pdf,25,先取 Top-K 候選重新評分，再取 Top-N 給 LLM 作為外部知識。,True
+QA038-1,F038,Re-Ranker成本,為何 Re-Ranker 要考量 Batch Size？,對 K 個候選做重排序時，Batch Size B 的批次數約為 ceil(K/B)。,data/source/MMIP_Week10_V4.pdf,25,對 K 個候選做重排序時，Batch Size B 的批次數約為 ceil(K/B)。,False
+QA038-2,F038,Re-Ranker成本,請依據第十週教材說明「Re-Ranker成本」的定義或主要重點。,對 K 個候選做重排序時，Batch Size B 的批次數約為 ceil(K/B)。,data/source/MMIP_Week10_V4.pdf,25,對 K 個候選做重排序時，Batch Size B 的批次數約為 ceil(K/B)。,True
+QA038-3,F038,Re-Ranker成本,我想知道Re-Ranker成本在這堂 RAG 課程中代表什麼？,對 K 個候選做重排序時，Batch Size B 的批次數約為 ceil(K/B)。,data/source/MMIP_Week10_V4.pdf,25,對 K 個候選做重排序時，Batch Size B 的批次數約為 ceil(K/B)。,True
+QA038-4,F038,Re-Ranker成本,老師在第 25 頁提到Re-Ranker成本，內容是什麼？,對 K 個候選做重排序時，Batch Size B 的批次數約為 ceil(K/B)。,data/source/MMIP_Week10_V4.pdf,25,對 K 個候選做重排序時，Batch Size B 的批次數約為 ceil(K/B)。,True
+QA039-1,F039,Bi-Encoder,Bi-Encoder 如何計算相關性？,Bi-Encoder 分別編碼 Query 與 Chunk，使用向量相似度做快速篩選。,data/source/MMIP_Week10_V4.pdf,30,Bi-Encoder 分別編碼 Query 與 Chunk，使用向量相似度做快速篩選。,False
+QA039-2,F039,Bi-Encoder,請依據第十週教材說明「Bi-Encoder」的定義或主要重點。,Bi-Encoder 分別編碼 Query 與 Chunk，使用向量相似度做快速篩選。,data/source/MMIP_Week10_V4.pdf,30,Bi-Encoder 分別編碼 Query 與 Chunk，使用向量相似度做快速篩選。,True
+QA039-3,F039,Bi-Encoder,我想知道Bi-Encoder在這堂 RAG 課程中代表什麼？,Bi-Encoder 分別編碼 Query 與 Chunk，使用向量相似度做快速篩選。,data/source/MMIP_Week10_V4.pdf,30,Bi-Encoder 分別編碼 Query 與 Chunk，使用向量相似度做快速篩選。,True
+QA039-4,F039,Bi-Encoder,老師在第 30 頁提到Bi-Encoder，內容是什麼？,Bi-Encoder 分別編碼 Query 與 Chunk，使用向量相似度做快速篩選。,data/source/MMIP_Week10_V4.pdf,30,Bi-Encoder 分別編碼 Query 與 Chunk，使用向量相似度做快速篩選。,True
+QA040-1,F040,Cross-Encoder,Cross-Encoder 為什麼適合重新排序？,Cross-Encoder 將 Query 與 Chunk 聯合輸入模型，較適合細緻相關性評分。,data/source/MMIP_Week10_V4.pdf,30,Cross-Encoder 將 Query 與 Chunk 聯合輸入模型，較適合細緻相關性評分。,False
+QA040-2,F040,Cross-Encoder,請依據第十週教材說明「Cross-Encoder」的定義或主要重點。,Cross-Encoder 將 Query 與 Chunk 聯合輸入模型，較適合細緻相關性評分。,data/source/MMIP_Week10_V4.pdf,30,Cross-Encoder 將 Query 與 Chunk 聯合輸入模型，較適合細緻相關性評分。,True
+QA040-3,F040,Cross-Encoder,我想知道Cross-Encoder在這堂 RAG 課程中代表什麼？,Cross-Encoder 將 Query 與 Chunk 聯合輸入模型，較適合細緻相關性評分。,data/source/MMIP_Week10_V4.pdf,30,Cross-Encoder 將 Query 與 Chunk 聯合輸入模型，較適合細緻相關性評分。,True
+QA040-4,F040,Cross-Encoder,老師在第 30 頁提到Cross-Encoder，內容是什麼？,Cross-Encoder 將 Query 與 Chunk 聯合輸入模型，較適合細緻相關性評分。,data/source/MMIP_Week10_V4.pdf,30,Cross-Encoder 將 Query 與 Chunk 聯合輸入模型，較適合細緻相關性評分。,True
+QA041-1,F041,Self-RAG,Self-RAG 的核心特色是什麼？,Self-RAG 使用 Reflection Tokens 學會按需檢索、生成與自我評價。,data/source/MMIP_Week10_V4.pdf,31,Self-RAG 使用 Reflection Tokens 學會按需檢索、生成與自我評價。,False
+QA041-2,F041,Self-RAG,請依據第十週教材說明「Self-RAG」的定義或主要重點。,Self-RAG 使用 Reflection Tokens 學會按需檢索、生成與自我評價。,data/source/MMIP_Week10_V4.pdf,31,Self-RAG 使用 Reflection Tokens 學會按需檢索、生成與自我評價。,True
+QA041-3,F041,Self-RAG,我想知道Self-RAG在這堂 RAG 課程中代表什麼？,Self-RAG 使用 Reflection Tokens 學會按需檢索、生成與自我評價。,data/source/MMIP_Week10_V4.pdf,31,Self-RAG 使用 Reflection Tokens 學會按需檢索、生成與自我評價。,True
+QA041-4,F041,Self-RAG,老師在第 31 頁提到Self-RAG，內容是什麼？,Self-RAG 使用 Reflection Tokens 學會按需檢索、生成與自我評價。,data/source/MMIP_Week10_V4.pdf,31,Self-RAG 使用 Reflection Tokens 學會按需檢索、生成與自我評價。,True
+QA042-1,F042,Retrieve Token,Self-RAG 中 Retrieve Token 的用途是什麼？,Retrieve Token 用來決定目前是否需要外部檢索。,data/source/MMIP_Week10_V4.pdf,36,Retrieve Token 用來決定目前是否需要外部檢索。,False
+QA042-2,F042,Retrieve Token,請依據第十週教材說明「Retrieve Token」的定義或主要重點。,Retrieve Token 用來決定目前是否需要外部檢索。,data/source/MMIP_Week10_V4.pdf,36,Retrieve Token 用來決定目前是否需要外部檢索。,True
+QA042-3,F042,Retrieve Token,我想知道Retrieve Token在這堂 RAG 課程中代表什麼？,Retrieve Token 用來決定目前是否需要外部檢索。,data/source/MMIP_Week10_V4.pdf,36,Retrieve Token 用來決定目前是否需要外部檢索。,True
+QA042-4,F042,Retrieve Token,老師在第 36 頁提到Retrieve Token，內容是什麼？,Retrieve Token 用來決定目前是否需要外部檢索。,data/source/MMIP_Week10_V4.pdf,36,Retrieve Token 用來決定目前是否需要外部檢索。,True
+QA043-1,F043,IsREL Token,IsREL 評價哪個面向？,IsREL Token 評價檢索到的段落與問題是否相關。,data/source/MMIP_Week10_V4.pdf,36,IsREL Token 評價檢索到的段落與問題是否相關。,False
+QA043-2,F043,IsREL Token,請依據第十週教材說明「IsREL Token」的定義或主要重點。,IsREL Token 評價檢索到的段落與問題是否相關。,data/source/MMIP_Week10_V4.pdf,36,IsREL Token 評價檢索到的段落與問題是否相關。,True
+QA043-3,F043,IsREL Token,我想知道IsREL Token在這堂 RAG 課程中代表什麼？,IsREL Token 評價檢索到的段落與問題是否相關。,data/source/MMIP_Week10_V4.pdf,36,IsREL Token 評價檢索到的段落與問題是否相關。,True
+QA043-4,F043,IsREL Token,老師在第 36 頁提到IsREL Token，內容是什麼？,IsREL Token 評價檢索到的段落與問題是否相關。,data/source/MMIP_Week10_V4.pdf,36,IsREL Token 評價檢索到的段落與問題是否相關。,True
+QA044-1,F044,IsSUP Token,IsSUP 評價哪個面向？,IsSUP Token 評價生成敘述是否受到檢索段落支持。,data/source/MMIP_Week10_V4.pdf,36,IsSUP Token 評價生成敘述是否受到檢索段落支持。,False
+QA044-2,F044,IsSUP Token,請依據第十週教材說明「IsSUP Token」的定義或主要重點。,IsSUP Token 評價生成敘述是否受到檢索段落支持。,data/source/MMIP_Week10_V4.pdf,36,IsSUP Token 評價生成敘述是否受到檢索段落支持。,True
+QA044-3,F044,IsSUP Token,我想知道IsSUP Token在這堂 RAG 課程中代表什麼？,IsSUP Token 評價生成敘述是否受到檢索段落支持。,data/source/MMIP_Week10_V4.pdf,36,IsSUP Token 評價生成敘述是否受到檢索段落支持。,True
+QA044-4,F044,IsSUP Token,老師在第 36 頁提到IsSUP Token，內容是什麼？,IsSUP Token 評價生成敘述是否受到檢索段落支持。,data/source/MMIP_Week10_V4.pdf,36,IsSUP Token 評價生成敘述是否受到檢索段落支持。,True
+QA045-1,F045,IsUSE Token,IsUSE 評價哪個面向？,IsUSE Token 評價整體回答的有用程度。,data/source/MMIP_Week10_V4.pdf,36,IsUSE Token 評價整體回答的有用程度。,False
+QA045-2,F045,IsUSE Token,請依據第十週教材說明「IsUSE Token」的定義或主要重點。,IsUSE Token 評價整體回答的有用程度。,data/source/MMIP_Week10_V4.pdf,36,IsUSE Token 評價整體回答的有用程度。,True
+QA045-3,F045,IsUSE Token,我想知道IsUSE Token在這堂 RAG 課程中代表什麼？,IsUSE Token 評價整體回答的有用程度。,data/source/MMIP_Week10_V4.pdf,36,IsUSE Token 評價整體回答的有用程度。,True
+QA045-4,F045,IsUSE Token,老師在第 36 頁提到IsUSE Token，內容是什麼？,IsUSE Token 評價整體回答的有用程度。,data/source/MMIP_Week10_V4.pdf,36,IsUSE Token 評價整體回答的有用程度。,True
+QA046-1,F046,Self-RAG Critic,Self-RAG 的 Critic 在訓練時做什麼？,Self-RAG 訓練時用 Critic 預先產生 Reflection Tokens 標註。,data/source/MMIP_Week10_V4.pdf,37,Self-RAG 訓練時用 Critic 預先產生 Reflection Tokens 標註。,False
+QA046-2,F046,Self-RAG Critic,請依據第十週教材說明「Self-RAG Critic」的定義或主要重點。,Self-RAG 訓練時用 Critic 預先產生 Reflection Tokens 標註。,data/source/MMIP_Week10_V4.pdf,37,Self-RAG 訓練時用 Critic 預先產生 Reflection Tokens 標註。,True
+QA046-3,F046,Self-RAG Critic,我想知道Self-RAG Critic在這堂 RAG 課程中代表什麼？,Self-RAG 訓練時用 Critic 預先產生 Reflection Tokens 標註。,data/source/MMIP_Week10_V4.pdf,37,Self-RAG 訓練時用 Critic 預先產生 Reflection Tokens 標註。,True
+QA046-4,F046,Self-RAG Critic,老師在第 37 頁提到Self-RAG Critic，內容是什麼？,Self-RAG 訓練時用 Critic 預先產生 Reflection Tokens 標註。,data/source/MMIP_Week10_V4.pdf,37,Self-RAG 訓練時用 Critic 預先產生 Reflection Tokens 標註。,True
+QA047-1,F047,Self-RAG Generator,Self-RAG 如何訓練 Generator？,Generator 以標註 Reflection Tokens 的資料進行 Next Token Prediction 訓練。,data/source/MMIP_Week10_V4.pdf,42,Generator 以標註 Reflection Tokens 的資料進行 Next Token Prediction 訓練。,False
+QA047-2,F047,Self-RAG Generator,請依據第十週教材說明「Self-RAG Generator」的定義或主要重點。,Generator 以標註 Reflection Tokens 的資料進行 Next Token Prediction 訓練。,data/source/MMIP_Week10_V4.pdf,42,Generator 以標註 Reflection Tokens 的資料進行 Next Token Prediction 訓練。,True
+QA047-3,F047,Self-RAG Generator,我想知道Self-RAG Generator在這堂 RAG 課程中代表什麼？,Generator 以標註 Reflection Tokens 的資料進行 Next Token Prediction 訓練。,data/source/MMIP_Week10_V4.pdf,42,Generator 以標註 Reflection Tokens 的資料進行 Next Token Prediction 訓練。,True
+QA047-4,F047,Self-RAG Generator,老師在第 42 頁提到Self-RAG Generator，內容是什麼？,Generator 以標註 Reflection Tokens 的資料進行 Next Token Prediction 訓練。,data/source/MMIP_Week10_V4.pdf,42,Generator 以標註 Reflection Tokens 的資料進行 Next Token Prediction 訓練。,True
+QA048-1,F048,Self-RAG推論,Self-RAG 推論時還需要同步執行 Critic 嗎？,推論時 Generator 自行預測 Reflection Tokens，不需每輪使用 Critic。,data/source/MMIP_Week10_V4.pdf,43,推論時 Generator 自行預測 Reflection Tokens，不需每輪使用 Critic。,False
+QA048-2,F048,Self-RAG推論,請依據第十週教材說明「Self-RAG推論」的定義或主要重點。,推論時 Generator 自行預測 Reflection Tokens，不需每輪使用 Critic。,data/source/MMIP_Week10_V4.pdf,43,推論時 Generator 自行預測 Reflection Tokens，不需每輪使用 Critic。,True
+QA048-3,F048,Self-RAG推論,我想知道Self-RAG推論在這堂 RAG 課程中代表什麼？,推論時 Generator 自行預測 Reflection Tokens，不需每輪使用 Critic。,data/source/MMIP_Week10_V4.pdf,43,推論時 Generator 自行預測 Reflection Tokens，不需每輪使用 Critic。,True
+QA048-4,F048,Self-RAG推論,老師在第 43 頁提到Self-RAG推論，內容是什麼？,推論時 Generator 自行預測 Reflection Tokens，不需每輪使用 Critic。,data/source/MMIP_Week10_V4.pdf,43,推論時 Generator 自行預測 Reflection Tokens，不需每輪使用 Critic。,True
+QA049-1,F049,Self-RAG Beam Search,Self-RAG 如何利用 Beam Search？,Self-RAG 可利用 Critique 分數和 Beam Search 選出較佳生成分支。,data/source/MMIP_Week10_V4.pdf,44,Self-RAG 可利用 Critique 分數和 Beam Search 選出較佳生成分支。,False
+QA049-2,F049,Self-RAG Beam Search,請依據第十週教材說明「Self-RAG Beam Search」的定義或主要重點。,Self-RAG 可利用 Critique 分數和 Beam Search 選出較佳生成分支。,data/source/MMIP_Week10_V4.pdf,44,Self-RAG 可利用 Critique 分數和 Beam Search 選出較佳生成分支。,True
+QA049-3,F049,Self-RAG Beam Search,我想知道Self-RAG Beam Search在這堂 RAG 課程中代表什麼？,Self-RAG 可利用 Critique 分數和 Beam Search 選出較佳生成分支。,data/source/MMIP_Week10_V4.pdf,44,Self-RAG 可利用 Critique 分數和 Beam Search 選出較佳生成分支。,True
+QA049-4,F049,Self-RAG Beam Search,老師在第 44 頁提到Self-RAG Beam Search，內容是什麼？,Self-RAG 可利用 Critique 分數和 Beam Search 選出較佳生成分支。,data/source/MMIP_Week10_V4.pdf,44,Self-RAG 可利用 Critique 分數和 Beam Search 選出較佳生成分支。,True
+QA050-1,F050,Corrective RAG,Corrective RAG 的目的為何？,Corrective RAG 在生成前評估檢索內容是否正確、模糊或錯誤。,data/source/MMIP_Week10_V4.pdf,45,Corrective RAG 在生成前評估檢索內容是否正確、模糊或錯誤。,False
+QA050-2,F050,Corrective RAG,請依據第十週教材說明「Corrective RAG」的定義或主要重點。,Corrective RAG 在生成前評估檢索內容是否正確、模糊或錯誤。,data/source/MMIP_Week10_V4.pdf,45,Corrective RAG 在生成前評估檢索內容是否正確、模糊或錯誤。,True
+QA050-3,F050,Corrective RAG,我想知道Corrective RAG在這堂 RAG 課程中代表什麼？,Corrective RAG 在生成前評估檢索內容是否正確、模糊或錯誤。,data/source/MMIP_Week10_V4.pdf,45,Corrective RAG 在生成前評估檢索內容是否正確、模糊或錯誤。,True
+QA050-4,F050,Corrective RAG,老師在第 45 頁提到Corrective RAG，內容是什麼？,Corrective RAG 在生成前評估檢索內容是否正確、模糊或錯誤。,data/source/MMIP_Week10_V4.pdf,45,Corrective RAG 在生成前評估檢索內容是否正確、模糊或錯誤。,True
+QA051-1,F051,Retrieval Evaluator,Retrieval Evaluator 在 CRAG 中負責什麼？,CRAG 的 Retrieval Evaluator 評價檢索段落品質，再決定知識補救策略。,data/source/MMIP_Week10_V4.pdf,46,CRAG 的 Retrieval Evaluator 評價檢索段落品質，再決定知識補救策略。,False
+QA051-2,F051,Retrieval Evaluator,請依據第十週教材說明「Retrieval Evaluator」的定義或主要重點。,CRAG 的 Retrieval Evaluator 評價檢索段落品質，再決定知識補救策略。,data/source/MMIP_Week10_V4.pdf,46,CRAG 的 Retrieval Evaluator 評價檢索段落品質，再決定知識補救策略。,True
+QA051-3,F051,Retrieval Evaluator,我想知道Retrieval Evaluator在這堂 RAG 課程中代表什麼？,CRAG 的 Retrieval Evaluator 評價檢索段落品質，再決定知識補救策略。,data/source/MMIP_Week10_V4.pdf,46,CRAG 的 Retrieval Evaluator 評價檢索段落品質，再決定知識補救策略。,True
+QA051-4,F051,Retrieval Evaluator,老師在第 46 頁提到Retrieval Evaluator，內容是什麼？,CRAG 的 Retrieval Evaluator 評價檢索段落品質，再決定知識補救策略。,data/source/MMIP_Week10_V4.pdf,46,CRAG 的 Retrieval Evaluator 評價檢索段落品質，再決定知識補救策略。,True
+QA052-1,F052,CRAG分類,CRAG 的三種檢索品質分類是什麼？,Correct、Ambiguous、Incorrect 可對應不同的內部知識與外部搜尋策略。,data/source/MMIP_Week10_V4.pdf,46,Correct、Ambiguous、Incorrect 可對應不同的內部知識與外部搜尋策略。,False
+QA052-2,F052,CRAG分類,請依據第十週教材說明「CRAG分類」的定義或主要重點。,Correct、Ambiguous、Incorrect 可對應不同的內部知識與外部搜尋策略。,data/source/MMIP_Week10_V4.pdf,46,Correct、Ambiguous、Incorrect 可對應不同的內部知識與外部搜尋策略。,True
+QA052-3,F052,CRAG分類,我想知道CRAG分類在這堂 RAG 課程中代表什麼？,Correct、Ambiguous、Incorrect 可對應不同的內部知識與外部搜尋策略。,data/source/MMIP_Week10_V4.pdf,46,Correct、Ambiguous、Incorrect 可對應不同的內部知識與外部搜尋策略。,True
+QA052-4,F052,CRAG分類,老師在第 46 頁提到CRAG分類，內容是什麼？,Correct、Ambiguous、Incorrect 可對應不同的內部知識與外部搜尋策略。,data/source/MMIP_Week10_V4.pdf,46,Correct、Ambiguous、Incorrect 可對應不同的內部知識與外部搜尋策略。,True
+QA053-1,F053,CRAG T5-Large,CRAG 使用什麼評估模型？,投影片提到 CRAG 使用約 0.77B 參數的 T5-Large 作為 Retrieval Evaluator。,data/source/MMIP_Week10_V4.pdf,46,投影片提到 CRAG 使用約 0.77B 參數的 T5-Large 作為 Retrieval Evaluator。,False
+QA053-2,F053,CRAG T5-Large,請依據第十週教材說明「CRAG T5-Large」的定義或主要重點。,投影片提到 CRAG 使用約 0.77B 參數的 T5-Large 作為 Retrieval Evaluator。,data/source/MMIP_Week10_V4.pdf,46,投影片提到 CRAG 使用約 0.77B 參數的 T5-Large 作為 Retrieval Evaluator。,True
+QA053-3,F053,CRAG T5-Large,我想知道CRAG T5-Large在這堂 RAG 課程中代表什麼？,投影片提到 CRAG 使用約 0.77B 參數的 T5-Large 作為 Retrieval Evaluator。,data/source/MMIP_Week10_V4.pdf,46,投影片提到 CRAG 使用約 0.77B 參數的 T5-Large 作為 Retrieval Evaluator。,True
+QA053-4,F053,CRAG T5-Large,老師在第 46 頁提到CRAG T5-Large，內容是什麼？,投影片提到 CRAG 使用約 0.77B 參數的 T5-Large 作為 Retrieval Evaluator。,data/source/MMIP_Week10_V4.pdf,46,投影片提到 CRAG 使用約 0.77B 參數的 T5-Large 作為 Retrieval Evaluator。,True
+QA054-1,F054,GraphRAG動機,為什麼要使用 GraphRAG？,GraphRAG 能利用實體關係，補足向量 RAG 對跨文件關聯和全域摘要的限制。,data/source/MMIP_Week10_V4.pdf,48,GraphRAG 能利用實體關係，補足向量 RAG 對跨文件關聯和全域摘要的限制。,False
+QA054-2,F054,GraphRAG動機,請依據第十週教材說明「GraphRAG動機」的定義或主要重點。,GraphRAG 能利用實體關係，補足向量 RAG 對跨文件關聯和全域摘要的限制。,data/source/MMIP_Week10_V4.pdf,48,GraphRAG 能利用實體關係，補足向量 RAG 對跨文件關聯和全域摘要的限制。,True
+QA054-3,F054,GraphRAG動機,我想知道GraphRAG動機在這堂 RAG 課程中代表什麼？,GraphRAG 能利用實體關係，補足向量 RAG 對跨文件關聯和全域摘要的限制。,data/source/MMIP_Week10_V4.pdf,48,GraphRAG 能利用實體關係，補足向量 RAG 對跨文件關聯和全域摘要的限制。,True
+QA054-4,F054,GraphRAG動機,老師在第 48 頁提到GraphRAG動機，內容是什麼？,GraphRAG 能利用實體關係，補足向量 RAG 對跨文件關聯和全域摘要的限制。,data/source/MMIP_Week10_V4.pdf,48,GraphRAG 能利用實體關係，補足向量 RAG 對跨文件關聯和全域摘要的限制。,True
+QA055-1,F055,GraphRAG整體主題,GraphRAG 如何協助 Whole Dataset Reasoning？,GraphRAG 可使用語意群集與預先摘要輔助回答整個資料集的主要主題。,data/source/MMIP_Week10_V4.pdf,51,GraphRAG 可使用語意群集與預先摘要輔助回答整個資料集的主要主題。,False
+QA055-2,F055,GraphRAG整體主題,請依據第十週教材說明「GraphRAG整體主題」的定義或主要重點。,GraphRAG 可使用語意群集與預先摘要輔助回答整個資料集的主要主題。,data/source/MMIP_Week10_V4.pdf,51,GraphRAG 可使用語意群集與預先摘要輔助回答整個資料集的主要主題。,True
+QA055-3,F055,GraphRAG整體主題,我想知道GraphRAG整體主題在這堂 RAG 課程中代表什麼？,GraphRAG 可使用語意群集與預先摘要輔助回答整個資料集的主要主題。,data/source/MMIP_Week10_V4.pdf,51,GraphRAG 可使用語意群集與預先摘要輔助回答整個資料集的主要主題。,True
+QA055-4,F055,GraphRAG整體主題,老師在第 51 頁提到GraphRAG整體主題，內容是什麼？,GraphRAG 可使用語意群集與預先摘要輔助回答整個資料集的主要主題。,data/source/MMIP_Week10_V4.pdf,51,GraphRAG 可使用語意群集與預先摘要輔助回答整個資料集的主要主題。,True
+QA056-1,F056,Knowledge Graph,知識圖的基本構成有哪些？,Knowledge Graph 由 Nodes、Relationships 及 Attributes 組成。,data/source/MMIP_Week10_V4.pdf,52,Knowledge Graph 由 Nodes、Relationships 及 Attributes 組成。,False
+QA056-2,F056,Knowledge Graph,請依據第十週教材說明「Knowledge Graph」的定義或主要重點。,Knowledge Graph 由 Nodes、Relationships 及 Attributes 組成。,data/source/MMIP_Week10_V4.pdf,52,Knowledge Graph 由 Nodes、Relationships 及 Attributes 組成。,True
+QA056-3,F056,Knowledge Graph,我想知道Knowledge Graph在這堂 RAG 課程中代表什麼？,Knowledge Graph 由 Nodes、Relationships 及 Attributes 組成。,data/source/MMIP_Week10_V4.pdf,52,Knowledge Graph 由 Nodes、Relationships 及 Attributes 組成。,True
+QA056-4,F056,Knowledge Graph,老師在第 52 頁提到Knowledge Graph，內容是什麼？,Knowledge Graph 由 Nodes、Relationships 及 Attributes 組成。,data/source/MMIP_Week10_V4.pdf,52,Knowledge Graph 由 Nodes、Relationships 及 Attributes 組成。,True
+QA057-1,F057,Graph Schema,Graph Schema 在 GraphRAG 的角色為何？,Graph Schema 定義實體類型與關係類型，可協助生成圖查詢。,data/source/MMIP_Week10_V4.pdf,53,Graph Schema 定義實體類型與關係類型，可協助生成圖查詢。,False
+QA057-2,F057,Graph Schema,請依據第十週教材說明「Graph Schema」的定義或主要重點。,Graph Schema 定義實體類型與關係類型，可協助生成圖查詢。,data/source/MMIP_Week10_V4.pdf,53,Graph Schema 定義實體類型與關係類型，可協助生成圖查詢。,True
+QA057-3,F057,Graph Schema,我想知道Graph Schema在這堂 RAG 課程中代表什麼？,Graph Schema 定義實體類型與關係類型，可協助生成圖查詢。,data/source/MMIP_Week10_V4.pdf,53,Graph Schema 定義實體類型與關係類型，可協助生成圖查詢。,True
+QA057-4,F057,Graph Schema,老師在第 53 頁提到Graph Schema，內容是什麼？,Graph Schema 定義實體類型與關係類型，可協助生成圖查詢。,data/source/MMIP_Week10_V4.pdf,53,Graph Schema 定義實體類型與關係類型，可協助生成圖查詢。,True
+QA058-1,F058,Graph Traversal,GraphRAG 為何需要多跳查詢？,GraphRAG 可以由實體開始沿相關關係走一步或多步取得證據。,data/source/MMIP_Week10_V4.pdf,53,GraphRAG 可以由實體開始沿相關關係走一步或多步取得證據。,False
+QA058-2,F058,Graph Traversal,請依據第十週教材說明「Graph Traversal」的定義或主要重點。,GraphRAG 可以由實體開始沿相關關係走一步或多步取得證據。,data/source/MMIP_Week10_V4.pdf,53,GraphRAG 可以由實體開始沿相關關係走一步或多步取得證據。,True
+QA058-3,F058,Graph Traversal,我想知道Graph Traversal在這堂 RAG 課程中代表什麼？,GraphRAG 可以由實體開始沿相關關係走一步或多步取得證據。,data/source/MMIP_Week10_V4.pdf,53,GraphRAG 可以由實體開始沿相關關係走一步或多步取得證據。,True
+QA058-4,F058,Graph Traversal,老師在第 53 頁提到Graph Traversal，內容是什麼？,GraphRAG 可以由實體開始沿相關關係走一步或多步取得證據。,data/source/MMIP_Week10_V4.pdf,53,GraphRAG 可以由實體開始沿相關關係走一步或多步取得證據。,True
+QA059-1,F059,Neo4j,Neo4j 可以在 GraphRAG 中做什麼？,Neo4j 是可用於圖資料存取與查詢的圖資料庫工具。,data/source/MMIP_Week10_V4.pdf,54,Neo4j 是可用於圖資料存取與查詢的圖資料庫工具。,False
+QA059-2,F059,Neo4j,請依據第十週教材說明「Neo4j」的定義或主要重點。,Neo4j 是可用於圖資料存取與查詢的圖資料庫工具。,data/source/MMIP_Week10_V4.pdf,54,Neo4j 是可用於圖資料存取與查詢的圖資料庫工具。,True
+QA059-3,F059,Neo4j,我想知道Neo4j在這堂 RAG 課程中代表什麼？,Neo4j 是可用於圖資料存取與查詢的圖資料庫工具。,data/source/MMIP_Week10_V4.pdf,54,Neo4j 是可用於圖資料存取與查詢的圖資料庫工具。,True
+QA059-4,F059,Neo4j,老師在第 54 頁提到Neo4j，內容是什麼？,Neo4j 是可用於圖資料存取與查詢的圖資料庫工具。,data/source/MMIP_Week10_V4.pdf,54,Neo4j 是可用於圖資料存取與查詢的圖資料庫工具。,True
+QA060-1,F060,VideoRAG,VideoRAG 和文字 RAG 的根本不同是什麼？,VideoRAG 擴大外部知識形式，將影片內容納入檢索與回答。,data/source/MMIP_Week10_V4.pdf,56,VideoRAG 擴大外部知識形式，將影片內容納入檢索與回答。,False
+QA060-2,F060,VideoRAG,請依據第十週教材說明「VideoRAG」的定義或主要重點。,VideoRAG 擴大外部知識形式，將影片內容納入檢索與回答。,data/source/MMIP_Week10_V4.pdf,56,VideoRAG 擴大外部知識形式，將影片內容納入檢索與回答。,True
+QA060-3,F060,VideoRAG,我想知道VideoRAG在這堂 RAG 課程中代表什麼？,VideoRAG 擴大外部知識形式，將影片內容納入檢索與回答。,data/source/MMIP_Week10_V4.pdf,56,VideoRAG 擴大外部知識形式，將影片內容納入檢索與回答。,True
+QA060-4,F060,VideoRAG,老師在第 56 頁提到VideoRAG，內容是什麼？,VideoRAG 擴大外部知識形式，將影片內容納入檢索與回答。,data/source/MMIP_Week10_V4.pdf,56,VideoRAG 擴大外部知識形式，將影片內容納入檢索與回答。,True
+QA061-1,F061,VideoRAG步驟,VideoRAG 的三個主要步驟有哪些？,VideoRAG 的核心流程包含影片檢索、影格選擇與生成。,data/source/MMIP_Week10_V4.pdf,57,VideoRAG 的核心流程包含影片檢索、影格選擇與生成。,False
+QA061-2,F061,VideoRAG步驟,請依據第十週教材說明「VideoRAG步驟」的定義或主要重點。,VideoRAG 的核心流程包含影片檢索、影格選擇與生成。,data/source/MMIP_Week10_V4.pdf,57,VideoRAG 的核心流程包含影片檢索、影格選擇與生成。,True
+QA061-3,F061,VideoRAG步驟,我想知道VideoRAG步驟在這堂 RAG 課程中代表什麼？,VideoRAG 的核心流程包含影片檢索、影格選擇與生成。,data/source/MMIP_Week10_V4.pdf,57,VideoRAG 的核心流程包含影片檢索、影格選擇與生成。,True
+QA061-4,F061,VideoRAG步驟,老師在第 57 頁提到VideoRAG步驟，內容是什麼？,VideoRAG 的核心流程包含影片檢索、影格選擇與生成。,data/source/MMIP_Week10_V4.pdf,57,VideoRAG 的核心流程包含影片檢索、影格選擇與生成。,True
+QA062-1,F062,影片檢索,如何從多個影片找出與文字問題相關的影片？,VideoRAG 使用可對齊的影片與文字編碼器檢索相關影片。,data/source/MMIP_Week10_V4.pdf,59,VideoRAG 使用可對齊的影片與文字編碼器檢索相關影片。,False
+QA062-2,F062,影片檢索,請依據第十週教材說明「影片檢索」的定義或主要重點。,VideoRAG 使用可對齊的影片與文字編碼器檢索相關影片。,data/source/MMIP_Week10_V4.pdf,59,VideoRAG 使用可對齊的影片與文字編碼器檢索相關影片。,True
+QA062-3,F062,影片檢索,我想知道影片檢索在這堂 RAG 課程中代表什麼？,VideoRAG 使用可對齊的影片與文字編碼器檢索相關影片。,data/source/MMIP_Week10_V4.pdf,59,VideoRAG 使用可對齊的影片與文字編碼器檢索相關影片。,True
+QA062-4,F062,影片檢索,老師在第 59 頁提到影片檢索，內容是什麼？,VideoRAG 使用可對齊的影片與文字編碼器檢索相關影片。,data/source/MMIP_Week10_V4.pdf,59,VideoRAG 使用可對齊的影片與文字編碼器檢索相關影片。,True
+QA063-1,F063,Frame Sampling,VideoRAG 初步如何取樣影片影格？,VideoRAG 論文先以 1 FPS 抽取影片影格，再選擇代表性影格。,data/source/MMIP_Week10_V4.pdf,60,VideoRAG 論文先以 1 FPS 抽取影片影格，再選擇代表性影格。,False
+QA063-2,F063,Frame Sampling,請依據第十週教材說明「Frame Sampling」的定義或主要重點。,VideoRAG 論文先以 1 FPS 抽取影片影格，再選擇代表性影格。,data/source/MMIP_Week10_V4.pdf,60,VideoRAG 論文先以 1 FPS 抽取影片影格，再選擇代表性影格。,True
+QA063-3,F063,Frame Sampling,我想知道Frame Sampling在這堂 RAG 課程中代表什麼？,VideoRAG 論文先以 1 FPS 抽取影片影格，再選擇代表性影格。,data/source/MMIP_Week10_V4.pdf,60,VideoRAG 論文先以 1 FPS 抽取影片影格，再選擇代表性影格。,True
+QA063-4,F063,Frame Sampling,老師在第 60 頁提到Frame Sampling，內容是什麼？,VideoRAG 論文先以 1 FPS 抽取影片影格，再選擇代表性影格。,data/source/MMIP_Week10_V4.pdf,60,VideoRAG 論文先以 1 FPS 抽取影片影格，再選擇代表性影格。,True
+QA064-1,F064,CLIP特徵,Frame Selection 使用 CLIP 做什麼？,Frame Selection 可用 CLIP 將影格轉成影像特徵向量。,data/source/MMIP_Week10_V4.pdf,60,Frame Selection 可用 CLIP 將影格轉成影像特徵向量。,False
+QA064-2,F064,CLIP特徵,請依據第十週教材說明「CLIP特徵」的定義或主要重點。,Frame Selection 可用 CLIP 將影格轉成影像特徵向量。,data/source/MMIP_Week10_V4.pdf,60,Frame Selection 可用 CLIP 將影格轉成影像特徵向量。,True
+QA064-3,F064,CLIP特徵,我想知道CLIP特徵在這堂 RAG 課程中代表什麼？,Frame Selection 可用 CLIP 將影格轉成影像特徵向量。,data/source/MMIP_Week10_V4.pdf,60,Frame Selection 可用 CLIP 將影格轉成影像特徵向量。,True
+QA064-4,F064,CLIP特徵,老師在第 60 頁提到CLIP特徵，內容是什麼？,Frame Selection 可用 CLIP 將影格轉成影像特徵向量。,data/source/MMIP_Week10_V4.pdf,60,Frame Selection 可用 CLIP 將影格轉成影像特徵向量。,True
+QA065-1,F065,K-means++,VideoRAG 如何使用 K-means++？,Frame Selection 使用 K-means++ 分群並選擇代表性影格，講義以 64 張為例。,data/source/MMIP_Week10_V4.pdf,60,Frame Selection 使用 K-means++ 分群並選擇代表性影格，講義以 64 張為例。,False
+QA065-2,F065,K-means++,請依據第十週教材說明「K-means++」的定義或主要重點。,Frame Selection 使用 K-means++ 分群並選擇代表性影格，講義以 64 張為例。,data/source/MMIP_Week10_V4.pdf,60,Frame Selection 使用 K-means++ 分群並選擇代表性影格，講義以 64 張為例。,True
+QA065-3,F065,K-means++,我想知道K-means++在這堂 RAG 課程中代表什麼？,Frame Selection 使用 K-means++ 分群並選擇代表性影格，講義以 64 張為例。,data/source/MMIP_Week10_V4.pdf,60,Frame Selection 使用 K-means++ 分群並選擇代表性影格，講義以 64 張為例。,True
+QA065-4,F065,K-means++,老師在第 60 頁提到K-means++，內容是什麼？,Frame Selection 使用 K-means++ 分群並選擇代表性影格，講義以 64 張為例。,data/source/MMIP_Week10_V4.pdf,60,Frame Selection 使用 K-means++ 分群並選擇代表性影格，講義以 64 張為例。,True
+QA066-1,F066,32幀候選,VideoRAG 的候選影格組合有多少張？,VideoRAG 從代表影格中抽取每組 32 張的候選集合。,data/source/MMIP_Week10_V4.pdf,61,VideoRAG 從代表影格中抽取每組 32 張的候選集合。,False
+QA066-2,F066,32幀候選,請依據第十週教材說明「32幀候選」的定義或主要重點。,VideoRAG 從代表影格中抽取每組 32 張的候選集合。,data/source/MMIP_Week10_V4.pdf,61,VideoRAG 從代表影格中抽取每組 32 張的候選集合。,True
+QA066-3,F066,32幀候選,我想知道32幀候選在這堂 RAG 課程中代表什麼？,VideoRAG 從代表影格中抽取每組 32 張的候選集合。,data/source/MMIP_Week10_V4.pdf,61,VideoRAG 從代表影格中抽取每組 32 張的候選集合。,True
+QA066-4,F066,32幀候選,老師在第 61 頁提到32幀候選，內容是什麼？,VideoRAG 從代表影格中抽取每組 32 張的候選集合。,data/source/MMIP_Week10_V4.pdf,61,VideoRAG 從代表影格中抽取每組 32 張的候選集合。,True
+QA067-1,F067,40組抽樣,為何 VideoRAG 要抽樣 40 組候選影格？,VideoRAG 不窮舉組合，而是隨機抽取 40 組影格集合評分。,data/source/MMIP_Week10_V4.pdf,61,VideoRAG 不窮舉組合，而是隨機抽取 40 組影格集合評分。,False
+QA067-2,F067,40組抽樣,請依據第十週教材說明「40組抽樣」的定義或主要重點。,VideoRAG 不窮舉組合，而是隨機抽取 40 組影格集合評分。,data/source/MMIP_Week10_V4.pdf,61,VideoRAG 不窮舉組合，而是隨機抽取 40 組影格集合評分。,True
+QA067-3,F067,40組抽樣,我想知道40組抽樣在這堂 RAG 課程中代表什麼？,VideoRAG 不窮舉組合，而是隨機抽取 40 組影格集合評分。,data/source/MMIP_Week10_V4.pdf,61,VideoRAG 不窮舉組合，而是隨機抽取 40 組影格集合評分。,True
+QA067-4,F067,40組抽樣,老師在第 61 頁提到40組抽樣，內容是什麼？,VideoRAG 不窮舉組合，而是隨機抽取 40 組影格集合評分。,data/source/MMIP_Week10_V4.pdf,61,VideoRAG 不窮舉組合，而是隨機抽取 40 組影格集合評分。,True
+QA068-1,F068,MLP影格評分,VideoRAG 如何替候選影格組合評分？,影格與 Query 經特徵轉換、平均池化後可用 Dot Product 計算相關分數。,data/source/MMIP_Week10_V4.pdf,61,影格與 Query 經特徵轉換、平均池化後可用 Dot Product 計算相關分數。,False
+QA068-2,F068,MLP影格評分,請依據第十週教材說明「MLP影格評分」的定義或主要重點。,影格與 Query 經特徵轉換、平均池化後可用 Dot Product 計算相關分數。,data/source/MMIP_Week10_V4.pdf,61,影格與 Query 經特徵轉換、平均池化後可用 Dot Product 計算相關分數。,True
+QA068-3,F068,MLP影格評分,我想知道MLP影格評分在這堂 RAG 課程中代表什麼？,影格與 Query 經特徵轉換、平均池化後可用 Dot Product 計算相關分數。,data/source/MMIP_Week10_V4.pdf,61,影格與 Query 經特徵轉換、平均池化後可用 Dot Product 計算相關分數。,True
+QA068-4,F068,MLP影格評分,老師在第 61 頁提到MLP影格評分，內容是什麼？,影格與 Query 經特徵轉換、平均池化後可用 Dot Product 計算相關分數。,data/source/MMIP_Week10_V4.pdf,61,影格與 Query 經特徵轉換、平均池化後可用 Dot Product 計算相關分數。,True
+QA069-1,F069,影片字幕,VideoRAG 生成階段整合哪些資料？,Video-Augmented Generation 可結合選中的影格、字幕等文字內容和 Query。,data/source/MMIP_Week10_V4.pdf,58,Video-Augmented Generation 可結合選中的影格、字幕等文字內容和 Query。,False
+QA069-2,F069,影片字幕,請依據第十週教材說明「影片字幕」的定義或主要重點。,Video-Augmented Generation 可結合選中的影格、字幕等文字內容和 Query。,data/source/MMIP_Week10_V4.pdf,58,Video-Augmented Generation 可結合選中的影格、字幕等文字內容和 Query。,True
+QA069-3,F069,影片字幕,我想知道影片字幕在這堂 RAG 課程中代表什麼？,Video-Augmented Generation 可結合選中的影格、字幕等文字內容和 Query。,data/source/MMIP_Week10_V4.pdf,58,Video-Augmented Generation 可結合選中的影格、字幕等文字內容和 Query。,True
+QA069-4,F069,影片字幕,老師在第 58 頁提到影片字幕，內容是什麼？,Video-Augmented Generation 可結合選中的影格、字幕等文字內容和 Query。,data/source/MMIP_Week10_V4.pdf,58,Video-Augmented Generation 可結合選中的影格、字幕等文字內容和 Query。,True
+QA070-1,F070,RAG評估方向,RAG 評估應檢查哪些問題？,RAG 評估可檢查檢索內容是否相關、答案是否有根據、是否回答了問題。,data/source/MMIP_Week10_V4.pdf,65,RAG 評估可檢查檢索內容是否相關、答案是否有根據、是否回答了問題。,False
+QA070-2,F070,RAG評估方向,請依據第十週教材說明「RAG評估方向」的定義或主要重點。,RAG 評估可檢查檢索內容是否相關、答案是否有根據、是否回答了問題。,data/source/MMIP_Week10_V4.pdf,65,RAG 評估可檢查檢索內容是否相關、答案是否有根據、是否回答了問題。,True
+QA070-3,F070,RAG評估方向,我想知道RAG評估方向在這堂 RAG 課程中代表什麼？,RAG 評估可檢查檢索內容是否相關、答案是否有根據、是否回答了問題。,data/source/MMIP_Week10_V4.pdf,65,RAG 評估可檢查檢索內容是否相關、答案是否有根據、是否回答了問題。,True
+QA070-4,F070,RAG評估方向,老師在第 65 頁提到RAG評估方向，內容是什麼？,RAG 評估可檢查檢索內容是否相關、答案是否有根據、是否回答了問題。,data/source/MMIP_Week10_V4.pdf,65,RAG 評估可檢查檢索內容是否相關、答案是否有根據、是否回答了問題。,True
+QA071-1,F071,RAGAS,RAGAS 的主要評估角度是什麼？,RAGAS 提供 Context Relevance、Faithfulness、Answer Relevance 等評估角度。,data/source/MMIP_Week10_V4.pdf,66,RAGAS 提供 Context Relevance、Faithfulness、Answer Relevance 等評估角度。,False
+QA071-2,F071,RAGAS,請依據第十週教材說明「RAGAS」的定義或主要重點。,RAGAS 提供 Context Relevance、Faithfulness、Answer Relevance 等評估角度。,data/source/MMIP_Week10_V4.pdf,66,RAGAS 提供 Context Relevance、Faithfulness、Answer Relevance 等評估角度。,True
+QA071-3,F071,RAGAS,我想知道RAGAS在這堂 RAG 課程中代表什麼？,RAGAS 提供 Context Relevance、Faithfulness、Answer Relevance 等評估角度。,data/source/MMIP_Week10_V4.pdf,66,RAGAS 提供 Context Relevance、Faithfulness、Answer Relevance 等評估角度。,True
+QA071-4,F071,RAGAS,老師在第 66 頁提到RAGAS，內容是什麼？,RAGAS 提供 Context Relevance、Faithfulness、Answer Relevance 等評估角度。,data/source/MMIP_Week10_V4.pdf,66,RAGAS 提供 Context Relevance、Faithfulness、Answer Relevance 等評估角度。,True
+QA072-1,F072,Context Relevance,什麼是 Context Relevance？,Context Relevance 評量檢索內容與問題是否相關。,data/source/MMIP_Week10_V4.pdf,66,Context Relevance 評量檢索內容與問題是否相關。,False
+QA072-2,F072,Context Relevance,請依據第十週教材說明「Context Relevance」的定義或主要重點。,Context Relevance 評量檢索內容與問題是否相關。,data/source/MMIP_Week10_V4.pdf,66,Context Relevance 評量檢索內容與問題是否相關。,True
+QA072-3,F072,Context Relevance,我想知道Context Relevance在這堂 RAG 課程中代表什麼？,Context Relevance 評量檢索內容與問題是否相關。,data/source/MMIP_Week10_V4.pdf,66,Context Relevance 評量檢索內容與問題是否相關。,True
+QA072-4,F072,Context Relevance,老師在第 66 頁提到Context Relevance，內容是什麼？,Context Relevance 評量檢索內容與問題是否相關。,data/source/MMIP_Week10_V4.pdf,66,Context Relevance 評量檢索內容與問題是否相關。,True
+QA073-1,F073,Faithfulness,什麼是 Faithfulness？,Faithfulness 評量回答中的敘述能否從檢索內容推導獲得支持。,data/source/MMIP_Week10_V4.pdf,67,Faithfulness 評量回答中的敘述能否從檢索內容推導獲得支持。,False
+QA073-2,F073,Faithfulness,請依據第十週教材說明「Faithfulness」的定義或主要重點。,Faithfulness 評量回答中的敘述能否從檢索內容推導獲得支持。,data/source/MMIP_Week10_V4.pdf,67,Faithfulness 評量回答中的敘述能否從檢索內容推導獲得支持。,True
+QA073-3,F073,Faithfulness,我想知道Faithfulness在這堂 RAG 課程中代表什麼？,Faithfulness 評量回答中的敘述能否從檢索內容推導獲得支持。,data/source/MMIP_Week10_V4.pdf,67,Faithfulness 評量回答中的敘述能否從檢索內容推導獲得支持。,True
+QA073-4,F073,Faithfulness,老師在第 67 頁提到Faithfulness，內容是什麼？,Faithfulness 評量回答中的敘述能否從檢索內容推導獲得支持。,data/source/MMIP_Week10_V4.pdf,67,Faithfulness 評量回答中的敘述能否從檢索內容推導獲得支持。,True
+QA074-1,F074,Faithfulness公式,Faithfulness 的基本分數如何計算？,Faithfulness 可由有來源支持的敘述數量除以回答敘述總數估計。,data/source/MMIP_Week10_V4.pdf,68,Faithfulness 可由有來源支持的敘述數量除以回答敘述總數估計。,False
+QA074-2,F074,Faithfulness公式,請依據第十週教材說明「Faithfulness公式」的定義或主要重點。,Faithfulness 可由有來源支持的敘述數量除以回答敘述總數估計。,data/source/MMIP_Week10_V4.pdf,68,Faithfulness 可由有來源支持的敘述數量除以回答敘述總數估計。,True
+QA074-3,F074,Faithfulness公式,我想知道Faithfulness公式在這堂 RAG 課程中代表什麼？,Faithfulness 可由有來源支持的敘述數量除以回答敘述總數估計。,data/source/MMIP_Week10_V4.pdf,68,Faithfulness 可由有來源支持的敘述數量除以回答敘述總數估計。,True
+QA074-4,F074,Faithfulness公式,老師在第 68 頁提到Faithfulness公式，內容是什麼？,Faithfulness 可由有來源支持的敘述數量除以回答敘述總數估計。,data/source/MMIP_Week10_V4.pdf,68,Faithfulness 可由有來源支持的敘述數量除以回答敘述總數估計。,True
+QA075-1,F075,Answer Relevance,什麼是 Answer Relevance？,Answer Relevance 評量生成回答是否真正切中使用者問題。,data/source/MMIP_Week10_V4.pdf,66,Answer Relevance 評量生成回答是否真正切中使用者問題。,False
+QA075-2,F075,Answer Relevance,請依據第十週教材說明「Answer Relevance」的定義或主要重點。,Answer Relevance 評量生成回答是否真正切中使用者問題。,data/source/MMIP_Week10_V4.pdf,66,Answer Relevance 評量生成回答是否真正切中使用者問題。,True
+QA075-3,F075,Answer Relevance,我想知道Answer Relevance在這堂 RAG 課程中代表什麼？,Answer Relevance 評量生成回答是否真正切中使用者問題。,data/source/MMIP_Week10_V4.pdf,66,Answer Relevance 評量生成回答是否真正切中使用者問題。,True
+QA075-4,F075,Answer Relevance,老師在第 66 頁提到Answer Relevance，內容是什麼？,Answer Relevance 評量生成回答是否真正切中使用者問題。,data/source/MMIP_Week10_V4.pdf,66,Answer Relevance 評量生成回答是否真正切中使用者問題。,True
+QA076-1,F076,ARES,ARES 如何自動化評估 RAG？,ARES 會產生合成資料、訓練輕量評估模型，並結合人工標註做系統比較。,data/source/MMIP_Week10_V4.pdf,70,ARES 會產生合成資料、訓練輕量評估模型，並結合人工標註做系統比較。,False
+QA076-2,F076,ARES,請依據第十週教材說明「ARES」的定義或主要重點。,ARES 會產生合成資料、訓練輕量評估模型，並結合人工標註做系統比較。,data/source/MMIP_Week10_V4.pdf,70,ARES 會產生合成資料、訓練輕量評估模型，並結合人工標註做系統比較。,True
+QA076-3,F076,ARES,我想知道ARES在這堂 RAG 課程中代表什麼？,ARES 會產生合成資料、訓練輕量評估模型，並結合人工標註做系統比較。,data/source/MMIP_Week10_V4.pdf,70,ARES 會產生合成資料、訓練輕量評估模型，並結合人工標註做系統比較。,True
+QA076-4,F076,ARES,老師在第 70 頁提到ARES，內容是什麼？,ARES 會產生合成資料、訓練輕量評估模型，並結合人工標註做系統比較。,data/source/MMIP_Week10_V4.pdf,70,ARES 會產生合成資料、訓練輕量評估模型，並結合人工標註做系統比較。,True
+QA077-1,F077,作業一基本,本週作業一的基礎要求是什麼？,作業一要建立至少 200 Embeddings 的 QA Dataset，展示多輪對話與 Reference。,data/source/MMIP_Week10_V4.pdf,72,作業一要建立至少 200 Embeddings 的 QA Dataset，展示多輪對話與 Reference。,False
+QA077-2,F077,作業一基本,請依據第十週教材說明「作業一基本」的定義或主要重點。,作業一要建立至少 200 Embeddings 的 QA Dataset，展示多輪對話與 Reference。,data/source/MMIP_Week10_V4.pdf,72,作業一要建立至少 200 Embeddings 的 QA Dataset，展示多輪對話與 Reference。,True
+QA077-3,F077,作業一基本,我想知道作業一基本在這堂 RAG 課程中代表什麼？,作業一要建立至少 200 Embeddings 的 QA Dataset，展示多輪對話與 Reference。,data/source/MMIP_Week10_V4.pdf,72,作業一要建立至少 200 Embeddings 的 QA Dataset，展示多輪對話與 Reference。,True
+QA077-4,F077,作業一基本,老師在第 72 頁提到作業一基本，內容是什麼？,作業一要建立至少 200 Embeddings 的 QA Dataset，展示多輪對話與 Reference。,data/source/MMIP_Week10_V4.pdf,72,作業一要建立至少 200 Embeddings 的 QA Dataset，展示多輪對話與 Reference。,True
+QA078-1,F078,作業一進階,作業一進階評分包含哪些？,作業一進階要求比較 Chunk/Overlap/Top-K、Prompting Technique 並設計 UI。,data/source/MMIP_Week10_V4.pdf,72,作業一進階要求比較 Chunk/Overlap/Top-K、Prompting Technique 並設計 UI。,False
+QA078-2,F078,作業一進階,請依據第十週教材說明「作業一進階」的定義或主要重點。,作業一進階要求比較 Chunk/Overlap/Top-K、Prompting Technique 並設計 UI。,data/source/MMIP_Week10_V4.pdf,72,作業一進階要求比較 Chunk/Overlap/Top-K、Prompting Technique 並設計 UI。,True
+QA078-3,F078,作業一進階,我想知道作業一進階在這堂 RAG 課程中代表什麼？,作業一進階要求比較 Chunk/Overlap/Top-K、Prompting Technique 並設計 UI。,data/source/MMIP_Week10_V4.pdf,72,作業一進階要求比較 Chunk/Overlap/Top-K、Prompting Technique 並設計 UI。,True
+QA078-4,F078,作業一進階,老師在第 72 頁提到作業一進階，內容是什麼？,作業一進階要求比較 Chunk/Overlap/Top-K、Prompting Technique 並設計 UI。,data/source/MMIP_Week10_V4.pdf,72,作業一進階要求比較 Chunk/Overlap/Top-K、Prompting Technique 並設計 UI。,True
+QA079-1,F079,作業二,本週作業二的要求是什麼？,作業二要自行錄製有說話和無聲操作影片，參考 VideoRAG 做多輪對話聊天機器人。,data/source/MMIP_Week10_V4.pdf,73,作業二要自行錄製有說話和無聲操作影片，參考 VideoRAG 做多輪對話聊天機器人。,False
+QA079-2,F079,作業二,請依據第十週教材說明「作業二」的定義或主要重點。,作業二要自行錄製有說話和無聲操作影片，參考 VideoRAG 做多輪對話聊天機器人。,data/source/MMIP_Week10_V4.pdf,73,作業二要自行錄製有說話和無聲操作影片，參考 VideoRAG 做多輪對話聊天機器人。,True
+QA079-3,F079,作業二,我想知道作業二在這堂 RAG 課程中代表什麼？,作業二要自行錄製有說話和無聲操作影片，參考 VideoRAG 做多輪對話聊天機器人。,data/source/MMIP_Week10_V4.pdf,73,作業二要自行錄製有說話和無聲操作影片，參考 VideoRAG 做多輪對話聊天機器人。,True
+QA079-4,F079,作業二,老師在第 73 頁提到作業二，內容是什麼？,作業二要自行錄製有說話和無聲操作影片，參考 VideoRAG 做多輪對話聊天機器人。,data/source/MMIP_Week10_V4.pdf,73,作業二要自行錄製有說話和無聲操作影片，參考 VideoRAG 做多輪對話聊天機器人。,True
+QA080-1,F080,作業三,本週作業三的要求是什麼？,作業三要用 RAGAS 或 ARES 等評估方式評估作業一，進階再評估 VideoRAG。,data/source/MMIP_Week10_V4.pdf,74,作業三要用 RAGAS 或 ARES 等評估方式評估作業一，進階再評估 VideoRAG。,False
+QA080-2,F080,作業三,請依據第十週教材說明「作業三」的定義或主要重點。,作業三要用 RAGAS 或 ARES 等評估方式評估作業一，進階再評估 VideoRAG。,data/source/MMIP_Week10_V4.pdf,74,作業三要用 RAGAS 或 ARES 等評估方式評估作業一，進階再評估 VideoRAG。,True
+QA080-3,F080,作業三,我想知道作業三在這堂 RAG 課程中代表什麼？,作業三要用 RAGAS 或 ARES 等評估方式評估作業一，進階再評估 VideoRAG。,data/source/MMIP_Week10_V4.pdf,74,作業三要用 RAGAS 或 ARES 等評估方式評估作業一，進階再評估 VideoRAG。,True
+QA080-4,F080,作業三,老師在第 74 頁提到作業三，內容是什麼？,作業三要用 RAGAS 或 ARES 等評估方式評估作業一，進階再評估 VideoRAG。,data/source/MMIP_Week10_V4.pdf,74,作業三要用 RAGAS 或 ARES 等評估方式評估作業一，進階再評估 VideoRAG。,True
+QA081-1,F081,作業四,本週作業四的要求是什麼？,作業四要將一篇 AI 論文 Graph 化，至少準備 20 道問答並評估 GraphRAG。,data/source/MMIP_Week10_V4.pdf,75,作業四要將一篇 AI 論文 Graph 化，至少準備 20 道問答並評估 GraphRAG。,False
+QA081-2,F081,作業四,請依據第十週教材說明「作業四」的定義或主要重點。,作業四要將一篇 AI 論文 Graph 化，至少準備 20 道問答並評估 GraphRAG。,data/source/MMIP_Week10_V4.pdf,75,作業四要將一篇 AI 論文 Graph 化，至少準備 20 道問答並評估 GraphRAG。,True
+QA081-3,F081,作業四,我想知道作業四在這堂 RAG 課程中代表什麼？,作業四要將一篇 AI 論文 Graph 化，至少準備 20 道問答並評估 GraphRAG。,data/source/MMIP_Week10_V4.pdf,75,作業四要將一篇 AI 論文 Graph 化，至少準備 20 道問答並評估 GraphRAG。,True
+QA081-4,F081,作業四,老師在第 75 頁提到作業四，內容是什麼？,作業四要將一篇 AI 論文 Graph 化，至少準備 20 道問答並評估 GraphRAG。,data/source/MMIP_Week10_V4.pdf,75,作業四要將一篇 AI 論文 Graph 化，至少準備 20 道問答並評估 GraphRAG。,True

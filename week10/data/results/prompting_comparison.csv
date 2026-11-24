@@ -1,0 +1,9 @@
+﻿strategy,question,rewritten,gold,hit_at_3
+raw,那它的用途呢？,那它的用途呢？,F042,1
+rewrite,那它的用途呢？,Retrieve Token：那它的用途呢？,F042,1
+raw,那它做什麼？,那它做什麼？,F064,0
+rewrite,那它做什麼？,CLIP特徵：那它做什麼？,F064,1
+raw,那它代表什麼？,那它代表什麼？,F057,0
+rewrite,那它代表什麼？,Graph Schema：那它代表什麼？,F057,1
+raw,那它如何計算？,那它如何計算？,F073,0
+rewrite,那它如何計算？,Faithfulness：那它如何計算？,F073,1

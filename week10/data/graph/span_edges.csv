@@ -1,0 +1,50 @@
+﻿subject,relation,object,page,evidence
+SPAN,AUTHOR,Cheng Wan,1,SPAN AUTHOR Cheng Wan
+SPAN,AUTHOR,Hongyuan Yu,1,SPAN AUTHOR Hongyuan Yu
+SPAN,AUTHOR,Zhiqi Li,1,SPAN AUTHOR Zhiqi Li
+SPAN,PUBLISHED_AT,CVPRW 2024,1,SPAN PUBLISHED_AT CVPRW 2024
+SPAN,SOLVES,SISR,1,SPAN SOLVES SISR
+SPAN,SOLVES,Efficient SR,1,SPAN SOLVES Efficient SR
+SPAN,USES,SPAB,3,Method: SPAN comprises six SPAB modules
+SPAN,USES,Parameter-free Attention,1,SPAN USES Parameter-free Attention
+SPAN,USES,Pixel Shuffle,3,SPAN USES Pixel Shuffle
+SPAN,USES,Concatenation,3,SPAN USES Concatenation
+SPAN,USES,3x3 Convolution,3,SPAN USES 3x3 Convolution
+SPAN,HAS_DESIGN,Six Blocks,3,SPAN HAS_DESIGN Six Blocks
+SPAB,USES,Symmetric Activation,3,SPAB USES Symmetric Activation
+SPAB,USES,Residual Connection,3,SPAB USES Residual Connection
+SPAB,USES,Elementwise Multiplication,3,SPAB USES Elementwise Multiplication
+SPAB,USES,3x3 Convolution,3,SPAB USES 3x3 Convolution
+SPAB,PRODUCES,Attention Map V,3,SPAB PRODUCES Attention Map V
+SPAB,PRODUCES,Pre-attention U,3,SPAB PRODUCES Pre-attention U
+3x3 Convolution,PRODUCES,Feature Map H,3,3x3 Convolution PRODUCES Feature Map H
+Symmetric Activation,PRODUCES,Attention Map V,3,Symmetric Activation PRODUCES Attention Map V
+Parameter-free Attention,USES,Symmetric Activation,3,Parameter-free Attention USES Symmetric Activation
+Parameter-free Attention,USES,Elementwise Multiplication,3,Parameter-free Attention USES Elementwise Multiplication
+SPAN,EVALUATED_ON,Set5,6,SPAN EVALUATED_ON Set5
+SPAN,EVALUATED_ON,Set14,6,SPAN EVALUATED_ON Set14
+SPAN,EVALUATED_ON,BSD100,6,SPAN EVALUATED_ON BSD100
+SPAN,EVALUATED_ON,Urban100,6,SPAN EVALUATED_ON Urban100
+SPAN,EVALUATED_ON,Manga109,6,SPAN EVALUATED_ON Manga109
+SPAN,EVALUATED_BY,PSNR,6,SPAN EVALUATED_BY PSNR
+SPAN,EVALUATED_BY,SSIM,6,SPAN EVALUATED_BY SSIM
+SPAN,EVALUATED_BY,Inference Runtime,6,SPAN EVALUATED_BY Inference Runtime
+SPAN,EVALUATED_BY,Parameter Count,6,SPAN EVALUATED_BY Parameter Count
+SPAN,TRAINED_ON,DIV2K,8,SPAN TRAINED_ON DIV2K
+SPAN,TRAINED_ON,LSDIR,8,SPAN TRAINED_ON LSDIR
+SPAN,TRAINED_WITH,L1 Loss,8,SPAN TRAINED_WITH L1 Loss
+SPAN,TRAINED_WITH,Adam,8,SPAN TRAINED_WITH Adam
+SPAN,DISTILLED_FROM,NGswin,8,SPAN DISTILLED_FROM NGswin
+SPAN,HAS_VARIANT,SPAN-S,6,SPAN HAS_VARIANT SPAN-S
+SPAN,ABLATION,SPAN_nores,7,SPAN ABLATION SPAN_nores
+SPAN,ABLATION,SPAN_noatt,7,SPAN ABLATION SPAN_noatt
+SPAN,ABLATION,SPAN_empty,7,SPAN ABLATION SPAN_empty
+SPAN,ABLATION,SPAN_rep,7,SPAN ABLATION SPAN_rep
+SPAN,WON,NTIRE 2024 ESR Overall,1,SPAN WON NTIRE 2024 ESR Overall
+SPAN,WON,NTIRE 2024 ESR Runtime,1,SPAN WON NTIRE 2024 ESR Runtime
+SPAN,EVALUATED_AT,4x,6,SPAN EVALUATED_AT 4x
+SPAN,EVALUATED_AT,2x,6,SPAN EVALUATED_AT 2x
+SPAN_nores,REMOVES,Residual Connection,7,SPAN_nores REMOVES Residual Connection
+SPAN_noatt,REMOVES,Parameter-free Attention,7,SPAN_noatt REMOVES Parameter-free Attention
+SPAN_empty,REMOVES,Parameter-free Attention,7,SPAN_empty REMOVES Parameter-free Attention
+SPAN_rep,USES,Residual Connection,7,SPAN_rep USES Residual Connection

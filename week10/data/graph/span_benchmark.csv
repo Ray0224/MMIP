@@ -1,0 +1,27 @@
+﻿id,question,subject,relation,expected,source_url
+G01,誰是 SPAN 的作者之一？,SPAN,AUTHOR,Cheng Wan|Hongyuan Yu|Zhiqi Li,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G02,SPAN 發表於哪個會議工作坊？,SPAN,PUBLISHED_AT,CVPRW 2024,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G03,SPAN 針對哪類超解析度任務？,SPAN,SOLVES,SISR|Efficient SR,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G04,SPAN 的核心模組包含哪個 Block？,SPAN,USES,SPAB,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G05,SPAN 使用哪種上採樣算子？,SPAN,USES,Pixel Shuffle,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G06,SPAN 的 Attention 類型為何？,SPAN,USES,Parameter-free Attention,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G07,SPAN 使用哪一種特徵整合操作？,SPAN,USES,Concatenation,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G08,SPAN 使用的卷積核尺寸為何？,SPAN,USES,3x3 Convolution,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G09,SPAN 網路堆疊多少個主要 Block？,SPAN,HAS_DESIGN,Six Blocks,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G10,SPAB 用哪種對稱激活函數設計？,SPAB,USES,Symmetric Activation,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G11,SPAB 用什麼避免資訊流失？,SPAB,USES,Residual Connection,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G12,SPAB 用何種運算將注意力和特徵結合？,SPAB,USES,Elementwise Multiplication,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G13,哪種運算產生 Feature Map H？,3x3 Convolution,PRODUCES,Feature Map H,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G14,SPAB 產生哪種 Attention 特徵？,SPAB,PRODUCES,Attention Map V,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G15,SPAN 使用哪些標準測試資料集？,SPAN,EVALUATED_ON,Set5|Set14|BSD100|Urban100|Manga109,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G16,SPAN 使用什麼重建品質指標？,SPAN,EVALUATED_BY,PSNR|SSIM,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G17,SPAN 用哪種效能指標衡量執行速度？,SPAN,EVALUATED_BY,Inference Runtime,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G18,NTIRE 版本的 SPAN 使用哪些訓練資料？,SPAN,TRAINED_ON,DIV2K|LSDIR,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G19,SPAN 訓練使用什麼損失函數？,SPAN,TRAINED_WITH,L1 Loss,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G20,SPAN 使用什麼最佳化器？,SPAN,TRAINED_WITH,Adam,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G21,SPAN 挑戰賽使用哪個教師模型？,SPAN,DISTILLED_FROM,NGswin,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G22,SPAN 的輕量版本叫什麼？,SPAN,HAS_VARIANT,SPAN-S,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G23,SPAN Ablation 包含哪些變體？,SPAN,ABLATION,SPAN_nores|SPAN_noatt|SPAN_empty|SPAN_rep,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G24,移除 residual 的模型是哪個？,SPAN_nores,REMOVES,Residual Connection,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G25,SPAN 在 NTIRE 2024 拿到哪些賽道第一？,SPAN,WON,NTIRE 2024 ESR Overall|NTIRE 2024 ESR Runtime,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf
+G26,SPAN 實驗包含哪些放大倍率？,SPAN,EVALUATED_AT,2x|4x,https://openaccess.thecvf.com/content/CVPR2024W/NTIRE/papers/Wan_Swift_Parameter-free_Attention_Network_for_Efficient_Super-Resolution_CVPRW_2024_paper.pdf

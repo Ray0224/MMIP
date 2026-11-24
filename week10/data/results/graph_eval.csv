@@ -1,0 +1,53 @@
+﻿id,method,question,expected,predicted,precision,recall,exact
+G01,oracle_subject_relation,誰是 SPAN 的作者之一？,Cheng Wan|Hongyuan Yu|Zhiqi Li,Cheng Wan|Hongyuan Yu|Zhiqi Li,1.0,1.0,1
+G01,parsed_query,誰是 SPAN 的作者之一？,Cheng Wan|Hongyuan Yu|Zhiqi Li,Cheng Wan|Hongyuan Yu|Zhiqi Li,1.0,1.0,1
+G02,oracle_subject_relation,SPAN 發表於哪個會議工作坊？,CVPRW 2024,CVPRW 2024,1.0,1.0,1
+G02,parsed_query,SPAN 發表於哪個會議工作坊？,CVPRW 2024,CVPRW 2024,1.0,1.0,1
+G03,oracle_subject_relation,SPAN 針對哪類超解析度任務？,Efficient SR|SISR,Efficient SR|SISR,1.0,1.0,1
+G03,parsed_query,SPAN 針對哪類超解析度任務？,Efficient SR|SISR,Efficient SR|SISR,1.0,1.0,1
+G04,oracle_subject_relation,SPAN 的核心模組包含哪個 Block？,SPAB,SPAB,1.0,1.0,1
+G04,parsed_query,SPAN 的核心模組包含哪個 Block？,SPAB,SPAB,1.0,1.0,1
+G05,oracle_subject_relation,SPAN 使用哪種上採樣算子？,Pixel Shuffle,Pixel Shuffle,1.0,1.0,1
+G05,parsed_query,SPAN 使用哪種上採樣算子？,Pixel Shuffle,Pixel Shuffle,1.0,1.0,1
+G06,oracle_subject_relation,SPAN 的 Attention 類型為何？,Parameter-free Attention,Parameter-free Attention,1.0,1.0,1
+G06,parsed_query,SPAN 的 Attention 類型為何？,Parameter-free Attention,Parameter-free Attention,1.0,1.0,1
+G07,oracle_subject_relation,SPAN 使用哪一種特徵整合操作？,Concatenation,Concatenation,1.0,1.0,1
+G07,parsed_query,SPAN 使用哪一種特徵整合操作？,Concatenation,Concatenation,1.0,1.0,1
+G08,oracle_subject_relation,SPAN 使用的卷積核尺寸為何？,3x3 Convolution,3x3 Convolution,1.0,1.0,1
+G08,parsed_query,SPAN 使用的卷積核尺寸為何？,3x3 Convolution,3x3 Convolution,1.0,1.0,1
+G09,oracle_subject_relation,SPAN 網路堆疊多少個主要 Block？,Six Blocks,Six Blocks,1.0,1.0,1
+G09,parsed_query,SPAN 網路堆疊多少個主要 Block？,Six Blocks,Six Blocks,1.0,1.0,1
+G10,oracle_subject_relation,SPAB 用哪種對稱激活函數設計？,Symmetric Activation,Symmetric Activation,1.0,1.0,1
+G10,parsed_query,SPAB 用哪種對稱激活函數設計？,Symmetric Activation,Symmetric Activation,1.0,1.0,1
+G11,oracle_subject_relation,SPAB 用什麼避免資訊流失？,Residual Connection,Residual Connection,1.0,1.0,1
+G11,parsed_query,SPAB 用什麼避免資訊流失？,Residual Connection,Residual Connection,1.0,1.0,1
+G12,oracle_subject_relation,SPAB 用何種運算將注意力和特徵結合？,Elementwise Multiplication,Elementwise Multiplication,1.0,1.0,1
+G12,parsed_query,SPAB 用何種運算將注意力和特徵結合？,Elementwise Multiplication,Elementwise Multiplication,1.0,1.0,1
+G13,oracle_subject_relation,哪種運算產生 Feature Map H？,Feature Map H,Feature Map H,1.0,1.0,1
+G13,parsed_query,哪種運算產生 Feature Map H？,Feature Map H,Feature Map H,1.0,1.0,1
+G14,oracle_subject_relation,SPAB 產生哪種 Attention 特徵？,Attention Map V,Attention Map V,1.0,1.0,1
+G14,parsed_query,SPAB 產生哪種 Attention 特徵？,Attention Map V,Attention Map V,1.0,1.0,1
+G15,oracle_subject_relation,SPAN 使用哪些標準測試資料集？,BSD100|Manga109|Set14|Set5|Urban100,BSD100|Manga109|Set14|Set5|Urban100,1.0,1.0,1
+G15,parsed_query,SPAN 使用哪些標準測試資料集？,BSD100|Manga109|Set14|Set5|Urban100,BSD100|Manga109|Set14|Set5|Urban100,1.0,1.0,1
+G16,oracle_subject_relation,SPAN 使用什麼重建品質指標？,PSNR|SSIM,PSNR|SSIM,1.0,1.0,1
+G16,parsed_query,SPAN 使用什麼重建品質指標？,PSNR|SSIM,PSNR|SSIM,1.0,1.0,1
+G17,oracle_subject_relation,SPAN 用哪種效能指標衡量執行速度？,Inference Runtime,Inference Runtime,1.0,1.0,1
+G17,parsed_query,SPAN 用哪種效能指標衡量執行速度？,Inference Runtime,Inference Runtime,1.0,1.0,1
+G18,oracle_subject_relation,NTIRE 版本的 SPAN 使用哪些訓練資料？,DIV2K|LSDIR,DIV2K|LSDIR,1.0,1.0,1
+G18,parsed_query,NTIRE 版本的 SPAN 使用哪些訓練資料？,DIV2K|LSDIR,DIV2K|LSDIR,1.0,1.0,1
+G19,oracle_subject_relation,SPAN 訓練使用什麼損失函數？,L1 Loss,L1 Loss,1.0,1.0,1
+G19,parsed_query,SPAN 訓練使用什麼損失函數？,L1 Loss,L1 Loss,1.0,1.0,1
+G20,oracle_subject_relation,SPAN 使用什麼最佳化器？,Adam,Adam,1.0,1.0,1
+G20,parsed_query,SPAN 使用什麼最佳化器？,Adam,Adam,1.0,1.0,1
+G21,oracle_subject_relation,SPAN 挑戰賽使用哪個教師模型？,NGswin,NGswin,1.0,1.0,1
+G21,parsed_query,SPAN 挑戰賽使用哪個教師模型？,NGswin,NGswin,1.0,1.0,1
+G22,oracle_subject_relation,SPAN 的輕量版本叫什麼？,SPAN-S,SPAN-S,1.0,1.0,1
+G22,parsed_query,SPAN 的輕量版本叫什麼？,SPAN-S,SPAN-S,1.0,1.0,1
+G23,oracle_subject_relation,SPAN Ablation 包含哪些變體？,SPAN_empty|SPAN_noatt|SPAN_nores|SPAN_rep,SPAN_empty|SPAN_noatt|SPAN_nores|SPAN_rep,1.0,1.0,1
+G23,parsed_query,SPAN Ablation 包含哪些變體？,SPAN_empty|SPAN_noatt|SPAN_nores|SPAN_rep,SPAN_empty|SPAN_noatt|SPAN_nores|SPAN_rep,1.0,1.0,1
+G24,oracle_subject_relation,移除 residual 的模型是哪個？,Residual Connection,Residual Connection,1.0,1.0,1
+G24,parsed_query,移除 residual 的模型是哪個？,Residual Connection,Residual Connection,1.0,1.0,1
+G25,oracle_subject_relation,SPAN 在 NTIRE 2024 拿到哪些賽道第一？,NTIRE 2024 ESR Overall|NTIRE 2024 ESR Runtime,NTIRE 2024 ESR Overall|NTIRE 2024 ESR Runtime,1.0,1.0,1
+G25,parsed_query,SPAN 在 NTIRE 2024 拿到哪些賽道第一？,NTIRE 2024 ESR Overall|NTIRE 2024 ESR Runtime,NTIRE 2024 ESR Overall|NTIRE 2024 ESR Runtime,1.0,1.0,1
+G26,oracle_subject_relation,SPAN 實驗包含哪些放大倍率？,2x|4x,2x|4x,1.0,1.0,1
+G26,parsed_query,SPAN 實驗包含哪些放大倍率？,2x|4x,2x|4x,1.0,1.0,1

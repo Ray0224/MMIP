@@ -1,0 +1,31 @@
+﻿test_id,question,gold_fact_id,reference_answer,source_page
+T01,RAG 如何利用外部證據減少 Hallucination？,F004,RAG 可提供檢索證據降低幻覺風險，但不能保證完全沒有幻覺。,5
+T02,Chunking 如何把長篇 Documents 切成便於檢索的段落？,F009,文件會先被切為多個 Chunks，再建立向量。,8
+T03,Query 和 Chunk 為什麼要用相同的 Embedding 模型？,F011,Query 和 Chunk 在基本架構中使用相同的 Embedding Model，以確保向量可比較。,9
+T04,System Prompt、對話紀錄與檢索 Context 如何交給 LLM？,F014,System Prompt 可以和多輪對話歷史、Query、檢索 Context 一同提供給 LLM。,9
+T05,在檢索評分中 MRR 對第五名的正確結果給幾分？,F017,MRR 使用正確結果排名倒數的平均，排名第 1 得 1 分，第 2 得 0.5 分。,10
+T06,Overlap Size 如何避免兩個 Chunks 之間斷掉內容？,F020,Overlap Size 是相鄰 Chunks 之間的重疊長度。,12
+T07,把資料整理為 QA Pair 再 Embedding Question 有什麼效果？,F021,將知識整理為 QA Pair，並對問題 Q 建立 Embedding，有助匹配使用者問句。,12
+T08,複雜表格為什麼可能不適合全部轉成 QA Pairs？,F026,對行列組合較多的表格，單純轉成大量問答可能效率不佳。,13
+T09,Query Rewriting 要怎樣補足「它」等代名詞？,F029,Query Rewriting 可補足代名詞、改寫疑問句與調整語言。,16
+T10,Multi-Query 遇到一口氣提出多題時要怎麼做？,F030,Multi-Query 會將複合查詢拆成多個子問題，分別檢索。,16
+T11,Step-Back Prompting 為什麼要先抽象出基本原理？,F031,Step-Back Prompting 先將具體問題抽象成高層原理，再推理回答。,16
+T12,Re-Ranker 怎麼改善搜尋結果的 relevance 排名？,F035,Re-Ranker 對 Query 與候選 Chunk 重新估計相關性，讓最合適段落排前面。,23
+T13,Cross-Encoder 的 [CLS] Query [SEP] Chunk [SEP] 要怎麼理解？,F036,Cross-Encoder 可接收 [CLS] Query [SEP] Chunk [SEP]，共同編碼後產生相關分數。,24
+T14,Re-Ranker 在 Top-K 候選與 Batch Size B 情境有何運算成本？,F038,對 K 個候選做重排序時，Batch Size B 的批次數約為 ceil(K/B)。,25
+T15,Self-RAG 為什麼要讓模型自行判斷是否檢索？,F041,Self-RAG 使用 Reflection Tokens 學會按需檢索、生成與自我評價。,31
+T16,IsREL Reflection Token 用來檢查相關性嗎？,F043,IsREL Token 評價檢索到的段落與問題是否相關。,36
+T17,IsSUP Reflection Token 用來評價哪種支持程度？,F044,IsSUP Token 評價生成敘述是否受到檢索段落支持。,36
+T18,Self-RAG 的 Generator 如何從包含 Reflection Tokens 的資料訓練？,F047,Generator 以標註 Reflection Tokens 的資料進行 Next Token Prediction 訓練。,42
+T19,Self-RAG 的 Beam Search 如何根據 Critique 分數挑選候選生成？,F049,Self-RAG 可利用 Critique 分數和 Beam Search 選出較佳生成分支。,44
+T20,Corrective RAG 的 Retrieval Evaluator 判斷什麼品質？,F051,CRAG 的 Retrieval Evaluator 評價檢索段落品質，再決定知識補救策略。,46
+T21,GraphRAG 用 Community Summarization 改善 Whole Dataset Reasoning 嗎？,F055,GraphRAG 可使用語意群集與預先摘要輔助回答整個資料集的主要主題。,51
+T22,Graph Traversal 在 GraphRAG 如何沿著相關實體進行多跳查詢？,F058,GraphRAG 可以由實體開始沿相關關係走一步或多步取得證據。,53
+T23,Neo4j 如何協助建立圖結構並進行 GraphRAG 查詢？,F059,Neo4j 是可用於圖資料存取與查詢的圖資料庫工具。,54
+T24,VideoRAG 如何透過影片與文字 Encoder 找到相關影片？,F062,VideoRAG 使用可對齊的影片與文字編碼器檢索相關影片。,59
+T25,Frame Selection 為什麼使用 CLIP 影格特徵？,F064,Frame Selection 可用 CLIP 將影格轉成影像特徵向量。,60
+T26,VideoRAG 的 K-means++ 如何選擇 64 張代表影格？,F065,Frame Selection 使用 K-means++ 分群並選擇代表性影格，講義以 64 張為例。,60
+T27,VideoRAG 如何利用 MLP 和 Dot Product 選擇影格組合？,F068,影格與 Query 經特徵轉換、平均池化後可用 Dot Product 計算相關分數。,61
+T28,RAG 評估時應分別檢查檢索 Context 和 Answer 的什麼品質？,F070,RAG 評估可檢查檢索內容是否相關、答案是否有根據、是否回答了問題。,65
+T29,Faithfulness 是否代表回答有檢索內容支持？,F073,Faithfulness 評量回答中的敘述能否從檢索內容推導獲得支持。,67
+T30,Answer Relevance 怎麼量測回答是否對應使用者問句？,F075,Answer Relevance 評量生成回答是否真正切中使用者問題。,66
