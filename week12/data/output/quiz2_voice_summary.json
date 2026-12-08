@@ -1,0 +1,18 @@
+{
+  "audio_input": "query.aac",
+  "stt_model": "Whisper Small",
+  "stt_device": "CUDA",
+  "recognized_text": "請查詢A路段的坑洞資料並告訴我坑洞數量與種面積",
+  "llm_model": "gemini-3.5-flash-lite",
+  "action_space": 11,
+  "answer": "A路段的坑洞數量為 2 個，總面積為 200。",
+  "agent_time_s": 43.21873510000296,
+  "tokens": 3560,
+  "react_turns": 5,
+  "function_calls": 4,
+  "completed": true,
+  "tts_engine": "pyttsx3",
+  "tts_voice": "Microsoft Hanhan Desktop - Chinese (Taiwan)",
+  "audio_output": "quiz2_voice_reply.wav",
+  "audio_size_bytes": 209822
+}

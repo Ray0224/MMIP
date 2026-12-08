@@ -1,0 +1,5 @@
+﻿Experiment,Model,Completed,Elapsed (s),Total Tokens,Turns,Answer
+A1,gemini-3.5-flash-lite,True,54.15,3801,6,A 路段坑洞統計已成功儲存至 A1.json
+A2,gemini-3.5-flash-lite,True,46.5,3923,6,A 路段的坑洞資料已整理完畢，總計有 2 個坑洞，面積加總為 200，結果已成功儲存至 A2.json。
+B1,gemini-3.5-flash-lite,True,38.32,3902,6,B 路段裂縫紀錄已成功統計並儲存至 B1.json。
+B2,gemini-3.5-flash-lite,True,24.39,1202,3,B 路段共有 2 處裂縫，面積合計為 125，統計結果已成功輸出至 B2.json。

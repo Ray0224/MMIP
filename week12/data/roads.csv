@@ -1,0 +1,7 @@
+id,road,kind,confidence,area
+1,A,pothole,0.91,120
+2,A,crack,0.88,40
+3,A,pothole,0.83,80
+4,B,crack,0.95,55
+5,B,pothole,0.72,90
+6,B,crack,0.89,70

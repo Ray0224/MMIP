@@ -1,0 +1,5 @@
+﻿Experiment,File Exists,Count,Total Area,Mean Area,Value Correct,Schema Correct
+A1,True,2,200,100.0,True,True
+A2,True,2,200,100.0,True,True
+B1,True,2,125,62.5,True,True
+B2,True,2,125,62.5,True,False

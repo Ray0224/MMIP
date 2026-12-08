@@ -1,0 +1,3 @@
+Experiment,Action_Space,Turns,Action_Calls,Unique_Actions,Skill_Used,Dynamic_Code_Used,Time_s,Tokens,Completed
+Skill-based Stitching,14,5,4,3,True,False,34.97302099999797,3723,True
+Dynamic Code Generation,14,4,3,3,True,True,129.0432976000011,5383,True

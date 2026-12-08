@@ -1,0 +1,12 @@
+Metric,Reference,Gemini,Passed
+width,512,512,True
+height,512,512,True
+total_pixels,262144,262144,True
+mean,115.41889572143555,115.41889572143555,True
+std,75.09351606054126,75.09351606054126,True
+bright_count,2422,2422,True
+dark_count,37295,37295,True
+bright_percent,0.923919677734375,0.923919677734375,True
+dark_percent,14.226913452148438,14.226913452148438,True
+histogram_total,262144,262144,True
+validated,True,True,True

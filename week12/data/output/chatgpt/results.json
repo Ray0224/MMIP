@@ -1,0 +1,13 @@
+{
+  "width": 512,
+  "height": 512,
+  "total_pixels": 262144,
+  "mean": 115.48240280151367,
+  "std": 75.03008269226314,
+  "bright_count": 2266,
+  "dark_count": 36837,
+  "bright_percent": 0.864410400390625,
+  "dark_percent": 14.052200317382812,
+  "histogram_total": 262144,
+  "validated": true
+}

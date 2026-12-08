@@ -1,0 +1,7 @@
+﻿Model,Prompt,Completed,Elapsed (s),Tokens,Turns,Tool Calls,Tools Used,Verified Tool Result,Answer,Error
+gemini-3.5-flash-lite,basic,True,44.6,2629,5,4,list_roads → query_road → filter_kind → summarize,True,A 路段坑洞數量為 2，總面積為 200。,
+gemini-3.5-flash-lite,TRIPO,True,49.94,2922,5,4,list_roads → query_road → filter_kind → summarize,True,A路段坑洞數量為 2，總面積為 200。,
+gemini-3.5-flash-lite,fewshot,True,32.18,2928,5,4,list_roads → query_road → filter_kind → summarize,True,A路段共有 2 個坑洞，總面積為 200。,
+gemini-3.6-flash,basic,True,11.99,3298,4,3,query_road → filter_kind → summarize,True,A路段坑洞數量為 2 個，總面積為 200。,
+gemini-3.6-flash,TRIPO,True,13.45,3883,5,4,list_roads → query_road → filter_kind → summarize,True,A路段坑洞數量為 2 個，總面積為 200。,
+gemini-3.6-flash,fewshot,True,43.24,3472,4,3,query_road → filter_kind → summarize,True,A 路段坑洞共有 2 個，總面積為 200。,

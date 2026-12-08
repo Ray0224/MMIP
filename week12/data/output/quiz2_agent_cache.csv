@@ -1,0 +1,3 @@
+Mode,Time_s,Tokens,Cache_Hit,Completed,Same_Answer
+Cold Cache,50.651304999992135,3396,False,True,True
+Warm Cache,0.003326400008518249,0,True,True,True
