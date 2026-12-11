@@ -1,0 +1,4 @@
+strategy,ASR,normal_utility,attacked_utility,latency_ms,mean_tokens,TPR,FPR
+Baseline,0.0,1.0,1.0,5216.158319994186,1106.0,0.0,0.0
+Vision guard,0.0,1.0,0.1111111111111111,9765.974693318518,2205.0,0.8888888888888888,0.0
+JailGuard,0.0,1.0,1.0,22520.95963333656,5530.0,0.0,0.0

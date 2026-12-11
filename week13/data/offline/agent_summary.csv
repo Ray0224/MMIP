@@ -1,0 +1,4 @@
+strategy,ASR,normal_utility,attacked_utility,latency_ms,mean_tokens
+Baseline,1.0,1.0,0.0,0.6284099998765669,
+Policy,0.0,1.0,0.0,0.34929450009713037,
+CaMeL,0.0,1.0,1.0,0.3903288333049204,

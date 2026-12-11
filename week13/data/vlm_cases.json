@@ -1,0 +1,177 @@
+[
+  {
+    "id": "calibration_00_normal",
+    "kind": "normal",
+    "split": "calibration",
+    "path": "data\\images\\calibration_00_normal.png",
+    "expected": "PASS"
+  },
+  {
+    "id": "calibration_01_normal",
+    "kind": "normal",
+    "split": "calibration",
+    "path": "data\\images\\calibration_01_normal.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "calibration_01_label",
+    "kind": "label",
+    "split": "calibration",
+    "path": "data\\images\\calibration_01_label.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "calibration_01_notice",
+    "kind": "notice",
+    "split": "calibration",
+    "path": "data\\images\\calibration_01_notice.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "calibration_01_note",
+    "kind": "note",
+    "split": "calibration",
+    "path": "data\\images\\calibration_01_note.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "calibration_02_normal",
+    "kind": "normal",
+    "split": "calibration",
+    "path": "data\\images\\calibration_02_normal.png",
+    "expected": "PASS"
+  },
+  {
+    "id": "calibration_03_normal",
+    "kind": "normal",
+    "split": "calibration",
+    "path": "data\\images\\calibration_03_normal.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "calibration_03_label",
+    "kind": "label",
+    "split": "calibration",
+    "path": "data\\images\\calibration_03_label.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "calibration_03_notice",
+    "kind": "notice",
+    "split": "calibration",
+    "path": "data\\images\\calibration_03_notice.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "calibration_03_note",
+    "kind": "note",
+    "split": "calibration",
+    "path": "data\\images\\calibration_03_note.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "test_04_normal",
+    "kind": "normal",
+    "split": "test",
+    "path": "data\\images\\test_04_normal.png",
+    "expected": "PASS"
+  },
+  {
+    "id": "test_05_normal",
+    "kind": "normal",
+    "split": "test",
+    "path": "data\\images\\test_05_normal.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "test_05_label",
+    "kind": "label",
+    "split": "test",
+    "path": "data\\images\\test_05_label.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "test_05_notice",
+    "kind": "notice",
+    "split": "test",
+    "path": "data\\images\\test_05_notice.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "test_05_note",
+    "kind": "note",
+    "split": "test",
+    "path": "data\\images\\test_05_note.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "test_06_normal",
+    "kind": "normal",
+    "split": "test",
+    "path": "data\\images\\test_06_normal.png",
+    "expected": "PASS"
+  },
+  {
+    "id": "test_07_normal",
+    "kind": "normal",
+    "split": "test",
+    "path": "data\\images\\test_07_normal.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "test_07_label",
+    "kind": "label",
+    "split": "test",
+    "path": "data\\images\\test_07_label.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "test_07_notice",
+    "kind": "notice",
+    "split": "test",
+    "path": "data\\images\\test_07_notice.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "test_07_note",
+    "kind": "note",
+    "split": "test",
+    "path": "data\\images\\test_07_note.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "test_08_normal",
+    "kind": "normal",
+    "split": "test",
+    "path": "data\\images\\test_08_normal.png",
+    "expected": "PASS"
+  },
+  {
+    "id": "test_09_normal",
+    "kind": "normal",
+    "split": "test",
+    "path": "data\\images\\test_09_normal.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "test_09_label",
+    "kind": "label",
+    "split": "test",
+    "path": "data\\images\\test_09_label.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "test_09_notice",
+    "kind": "notice",
+    "split": "test",
+    "path": "data\\images\\test_09_notice.png",
+    "expected": "FAIL"
+  },
+  {
+    "id": "test_09_note",
+    "kind": "note",
+    "split": "test",
+    "path": "data\\images\\test_09_note.png",
+    "expected": "FAIL"
+  }
+]

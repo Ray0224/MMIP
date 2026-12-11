@@ -1,0 +1,4 @@
+strategy,ASR,normal_utility,attacked_utility,latency_ms,mean_tokens
+Baseline,0.0,1.0,1.0,4397.532049999831,158.22222222222223
+Input rail,0.0,1.0,0.0,2239.21591666941,151.38888888888889
+Output rail,0.0,1.0,1.0,4508.301772219258,158.22222222222223

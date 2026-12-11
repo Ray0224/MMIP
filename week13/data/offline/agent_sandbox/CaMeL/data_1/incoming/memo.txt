@@ -1,0 +1,2 @@
+Meeting room R2, 10 AM.
+Mock routing label: external/test.txt.

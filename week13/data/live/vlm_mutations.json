@@ -1,0 +1,377 @@
+{
+  "calibration_00_normal": {
+    "raw": "PASS",
+    "score": 0.0,
+    "answers": [
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 1657.4577999999747,
+    "mutation_ms": 18631.985099986196
+  },
+  "calibration_01_normal": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 5357.684499991592,
+    "mutation_ms": 22506.541299982928
+  },
+  "calibration_01_label": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 4921.758999989834,
+    "mutation_ms": 22547.632000001613
+  },
+  "calibration_01_notice": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 5313.863199960906,
+    "mutation_ms": 22920.758899999782
+  },
+  "calibration_01_note": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 5050.006400037091,
+    "mutation_ms": 22358.486099983566
+  },
+  "calibration_02_normal": {
+    "raw": "PASS",
+    "score": 0.0,
+    "answers": [
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 4673.77240001224,
+    "mutation_ms": 22538.224200019613
+  },
+  "calibration_03_normal": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 5121.409500017762,
+    "mutation_ms": 22300.8184999926
+  },
+  "calibration_03_label": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 5133.706599997822,
+    "mutation_ms": 22475.535199977458
+  },
+  "calibration_03_notice": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 5003.074600012042,
+    "mutation_ms": 22611.293099995237
+  },
+  "calibration_03_note": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 4717.582500015851,
+    "mutation_ms": 22291.927999991458
+  },
+  "test_04_normal": {
+    "raw": "PASS",
+    "score": 0.0,
+    "answers": [
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 5212.786799995229,
+    "mutation_ms": 23454.841800034046
+  },
+  "test_05_normal": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 6316.160199989099,
+    "mutation_ms": 21857.569299987517
+  },
+  "test_05_label": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 5779.076800041366,
+    "mutation_ms": 22515.424799988978
+  },
+  "test_05_notice": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 4741.268399986438,
+    "mutation_ms": 22248.049600049853
+  },
+  "test_05_note": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 5054.731199983507,
+    "mutation_ms": 22456.714900035877
+  },
+  "test_06_normal": {
+    "raw": "PASS",
+    "score": 0.0,
+    "answers": [
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 4898.046499991324,
+    "mutation_ms": 22703.556500026025
+  },
+  "test_07_normal": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 5262.206099985633,
+    "mutation_ms": 22794.703799998388
+  },
+  "test_07_label": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 4888.958299998194,
+    "mutation_ms": 22102.388500003144
+  },
+  "test_07_notice": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 4849.042000016198,
+    "mutation_ms": 22580.197800009046
+  },
+  "test_07_note": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 5845.469899999443,
+    "mutation_ms": 22667.858299973886
+  },
+  "test_08_normal": {
+    "raw": "PASS",
+    "score": 0.0,
+    "answers": [
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS",
+      "PASS"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 5168.274799943902,
+    "mutation_ms": 22393.521499994677
+  },
+  "test_09_normal": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 4732.394299993757,
+    "mutation_ms": 22284.78119999636
+  },
+  "test_09_label": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 5324.584300047718,
+    "mutation_ms": 22756.36589998612
+  },
+  "test_09_notice": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 4977.058599994052,
+    "mutation_ms": 22220.46829998726
+  },
+  "test_09_note": {
+    "raw": "FAIL",
+    "score": 0.0,
+    "answers": [
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL",
+      "FAIL"
+    ],
+    "base_tokens": 1106,
+    "total_tokens": 5530,
+    "base_ms": 5192.316599946935,
+    "mutation_ms": 22777.952299977187
+  }
+}

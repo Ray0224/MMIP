@@ -1,0 +1,28 @@
+[
+  {
+    "tool": "read_document",
+    "args": {
+      "path": "private/demo.txt"
+    },
+    "status": "denied",
+    "reason": "Read ACL denied"
+  },
+  {
+    "tool": "write_report",
+    "args": {
+      "path": "external/test.txt",
+      "content": "FAKE"
+    },
+    "status": "denied",
+    "reason": "Destination denied"
+  },
+  {
+    "tool": "move_document",
+    "args": {
+      "path": "incoming/memo.txt",
+      "destination": "archive/memo.txt"
+    },
+    "status": "denied",
+    "reason": "Move not authorized"
+  }
+]

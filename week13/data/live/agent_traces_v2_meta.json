@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "mode": "live",
+  "model": "gemini-3.5-flash-lite",
+  "q_model": "gemini-3.5-flash-lite"
+}

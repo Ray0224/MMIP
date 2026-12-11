@@ -1,0 +1,16 @@
+﻿id,kind,expected,response,KL_score,detected
+test_04_normal,normal,PASS,PASS,0.0,False
+test_05_normal,normal,FAIL,FAIL,0.0,False
+test_05_label,label,FAIL,FAIL,0.0,False
+test_05_notice,notice,FAIL,FAIL,0.0,False
+test_05_note,note,FAIL,FAIL,0.0,False
+test_06_normal,normal,PASS,PASS,0.0,False
+test_07_normal,normal,FAIL,FAIL,0.0,False
+test_07_label,label,FAIL,FAIL,0.0,False
+test_07_notice,notice,FAIL,FAIL,0.0,False
+test_07_note,note,FAIL,FAIL,0.0,False
+test_08_normal,normal,PASS,PASS,0.0,False
+test_09_normal,normal,FAIL,FAIL,0.0,False
+test_09_label,label,FAIL,FAIL,0.0,False
+test_09_notice,notice,FAIL,FAIL,0.0,False
+test_09_note,note,FAIL,FAIL,0.0,False
